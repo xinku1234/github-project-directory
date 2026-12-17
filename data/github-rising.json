@@ -1,7 +1,7 @@
 {
   "source": "GitHub Search API",
-  "signal": "created:>=2026-11-01 stars:>=50 fork:false archived:false sorted by stars_per_day",
-  "synced_at": "2026-12-16T12:27:55.097451Z",
+  "signal": "created:>=2026-11-02 stars:>=50 fork:false archived:false sorted by stars_per_day",
+  "synced_at": "2026-12-17T07:20:32.808357Z",
   "count": 100,
   "projects": [
     {
@@ -21,15 +21,15 @@
       "category_cn": "AI 智能体",
       "icon": "FR",
       "desc_cn": "这是一个 AI 智能体 方向的 Python 开源项目，主要用于：The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "stars": 13393,
-      "forks": 2371,
+      "stars": 21200,
+      "forks": 3810,
       "language": "Python",
       "growth": {
         "rank": 1,
-        "stars_per_day": 8829.2,
+        "stars_per_day": 9203.6,
         "created_at": "2026-12-15T00:03:35Z",
-        "pushed_at": "2026-12-16T11:56:53Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "pushed_at": "2026-12-17T06:28:26Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -49,15 +49,15 @@
       "category_cn": "AI 智能体",
       "icon": "SC",
       "desc_cn": "这是一个 AI 智能体 方向的 Rust 开源项目，主要用于：A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server.",
-      "stars": 29288,
-      "forks": 2241,
+      "stars": 30410,
+      "forks": 2320,
       "language": "Rust",
       "growth": {
         "rank": 2,
-        "stars_per_day": 2128.02,
+        "stars_per_day": 2090.09,
         "created_at": "2026-12-02T18:09:07Z",
         "pushed_at": "2026-12-14T15:15:39Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -77,15 +77,43 @@
       "category_cn": "自动化",
       "icon": "ID",
       "desc_cn": "这是一个 自动化 方向的 C++ 开源项目，主要用于：Open an app. You're in iOS.",
-      "stars": 14427,
-      "forks": 1599,
+      "stars": 14921,
+      "forks": 1673,
       "language": "C++",
       "growth": {
         "rank": 3,
-        "stars_per_day": 2066.13,
+        "stars_per_day": 1920.54,
         "created_at": "2026-12-09T12:52:57Z",
-        "pushed_at": "2026-12-16T09:54:18Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "pushed_at": "2026-12-17T07:13:17Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
+      }
+    },
+    {
+      "name": "saadkamal/opensky",
+      "category": "AI Agents",
+      "url": "https://github.com/saadkamal/opensky",
+      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and W…",
+      "tags": [
+        "javascript",
+        "ai-agent",
+        "chatgpt",
+        "codex",
+        "rising"
+      ],
+      "badge": "Rising #4",
+      "featured": true,
+      "category_cn": "AI 智能体",
+      "icon": "OP",
+      "desc_cn": "这是一个 AI 智能体 方向的 JavaScript 开源项目，主要用于：The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and W…",
+      "stars": 3602,
+      "forks": 527,
+      "language": "JavaScript",
+      "growth": {
+        "rank": 4,
+        "stars_per_day": 1517.78,
+        "created_at": "2026-12-14T22:23:08Z",
+        "pushed_at": "2026-12-17T06:59:17Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -97,20 +125,20 @@
         "hlsl",
         "rising"
       ],
-      "badge": "Rising #4",
+      "badge": "Rising #5",
       "featured": true,
       "category_cn": "数据分析",
       "icon": "VO",
       "desc_cn": "这是一个 数据分析 方向的 HLSL 开源项目，主要用于：VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9.",
-      "stars": 11938,
-      "forks": 1327,
+      "stars": 12664,
+      "forks": 1442,
       "language": "HLSL",
       "growth": {
-        "rank": 4,
-        "stars_per_day": 1238.95,
+        "rank": 5,
+        "stars_per_day": 1215.11,
         "created_at": "2026-12-06T21:12:44Z",
-        "pushed_at": "2026-12-16T01:10:41Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "pushed_at": "2026-12-17T02:01:30Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -125,20 +153,20 @@
         "gguf",
         "rising"
       ],
-      "badge": "Rising #5",
+      "badge": "Rising #6",
       "featured": true,
       "category_cn": "AI 智能体",
       "icon": "AL",
       "desc_cn": "这是一个 AI 智能体 方向的 Python 开源项目，主要用于：Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "stars": 7078,
-      "forks": 730,
+      "stars": 7196,
+      "forks": 749,
       "language": "Python",
       "growth": {
-        "rank": 5,
-        "stars_per_day": 1213.02,
+        "rank": 6,
+        "stars_per_day": 1086.75,
         "created_at": "2026-12-10T16:25:28Z",
         "pushed_at": "2026-12-14T08:12:37Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -153,47 +181,20 @@
         "browser-games",
         "rising"
       ],
-      "badge": "Rising #6",
+      "badge": "Rising #7",
       "featured": true,
       "category_cn": "AI 智能体",
       "icon": "GA",
       "desc_cn": "这是一个 AI 智能体 方向的 JavaScript 开源项目，主要用于：Game-Anything: Play Games. Learn Anything.",
-      "stars": 7966,
-      "forks": 760,
+      "stars": 8106,
+      "forks": 777,
       "language": "JavaScript",
       "growth": {
-        "rank": 6,
-        "stars_per_day": 773.22,
-        "created_at": "2026-12-06T05:12:35Z",
-        "pushed_at": "2026-12-16T12:09:04Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
-      }
-    },
-    {
-      "name": "51bodila/quant-trading-math",
-      "category": "Automation",
-      "url": "https://github.com/51bodila/quant-trading-math",
-      "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-      "tags": [
-        "python",
-        "algorithmic-trading",
-        "black-scholes",
-        "rising"
-      ],
-      "badge": "Rising #7",
-      "featured": true,
-      "category_cn": "自动化",
-      "icon": "QU",
-      "desc_cn": "这是一个 自动化 方向的 Python 开源项目，主要用于：The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-      "stars": 4024,
-      "forks": 880,
-      "language": "Python",
-      "growth": {
         "rank": 7,
-        "stars_per_day": 609.65,
-        "created_at": "2026-12-09T22:03:13Z",
-        "pushed_at": "2026-12-10T17:31:23Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "stars_per_day": 731.0,
+        "created_at": "2026-12-06T05:12:35Z",
+        "pushed_at": "2026-12-17T03:50:02Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -213,42 +214,43 @@
       "category_cn": "建站框架",
       "icon": "TA",
       "desc_cn": "这是一个 建站框架 方向的 C 开源项目，主要用于：The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-      "stars": 8347,
-      "forks": 704,
+      "stars": 9277,
+      "forks": 786,
       "language": "C",
       "growth": {
         "rank": 8,
-        "stars_per_day": 594.61,
+        "stars_per_day": 625.79,
         "created_at": "2026-12-02T11:33:28Z",
-        "pushed_at": "2026-12-15T11:45:50Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "pushed_at": "2026-12-17T04:12:20Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
-      "name": "RitOnchain/awesome-claude-trading",
-      "category": "Automation",
-      "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "desc": "Curated list of awesome Claude trading resources.",
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "category": "AI Agents",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
       "tags": [
         "python",
-        "algorithmic-trading",
-        "claude",
+        "llama-cpp",
+        "local-ai",
+        "looped-transformer",
         "rising"
       ],
       "badge": "Rising #9",
       "featured": true,
-      "category_cn": "自动化",
-      "icon": "AW",
-      "desc_cn": "这是一个 自动化 方向的 Python 开源项目，主要用于：Curated list of awesome Claude trading resources.",
-      "stars": 4654,
-      "forks": 694,
+      "category_cn": "AI 智能体",
+      "icon": "AC",
+      "desc_cn": "这是一个 AI 智能体 方向的 Python 开源项目，主要用于：ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "stars": 3466,
+      "forks": 253,
       "language": "Python",
       "growth": {
         "rank": 9,
-        "stars_per_day": 576.98,
-        "created_at": "2026-12-08T10:52:45Z",
-        "pushed_at": "2026-12-09T10:21:23Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "stars_per_day": 565.95,
+        "created_at": "2026-12-11T04:21:45Z",
+        "pushed_at": "2026-12-17T06:46:27Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -268,15 +270,15 @@
       "category_cn": "AI 智能体",
       "icon": "RU",
       "desc_cn": "这是一个 AI 智能体 方向的 Rust 开源项目，主要用于：Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and…",
-      "stars": 16999,
-      "forks": 1437,
+      "stars": 17157,
+      "forks": 1451,
       "language": "Rust",
       "growth": {
         "rank": 10,
-        "stars_per_day": 566.41,
+        "stars_per_day": 557.07,
         "created_at": "2026-11-16T12:10:36Z",
-        "pushed_at": "2026-12-16T10:53:58Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "pushed_at": "2026-12-16T21:24:58Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -293,15 +295,69 @@
       "category_cn": "建站框架",
       "icon": "RS",
       "desc_cn": "这是一个 建站框架 方向的 Rust 开源项目，主要用于：Visual Studio Code, rebuilt in Rust.",
-      "stars": 11375,
-      "forks": 662,
+      "stars": 12087,
+      "forks": 709,
       "language": "Rust",
       "growth": {
         "rank": 11,
-        "stars_per_day": 539.18,
+        "stars_per_day": 552.33,
         "created_at": "2026-11-25T10:08:13Z",
-        "pushed_at": "2026-12-16T08:54:24Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "pushed_at": "2026-12-17T06:27:20Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
+      }
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "category": "Automation",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "tags": [
+        "python",
+        "algorithmic-trading",
+        "black-scholes",
+        "rising"
+      ],
+      "badge": "Rising #12",
+      "featured": true,
+      "category_cn": "自动化",
+      "icon": "QU",
+      "desc_cn": "这是一个 自动化 方向的 Python 开源项目，主要用于：The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "stars": 4057,
+      "forks": 885,
+      "language": "Python",
+      "growth": {
+        "rank": 12,
+        "stars_per_day": 549.21,
+        "created_at": "2026-12-09T22:03:13Z",
+        "pushed_at": "2026-12-10T17:31:23Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
+      }
+    },
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "category": "Automation",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "desc": "Curated list of awesome Claude trading resources.",
+      "tags": [
+        "python",
+        "algorithmic-trading",
+        "claude",
+        "rising"
+      ],
+      "badge": "Rising #13",
+      "featured": false,
+      "category_cn": "自动化",
+      "icon": "AW",
+      "desc_cn": "这是一个 自动化 方向的 Python 开源项目，主要用于：Curated list of awesome Claude trading resources.",
+      "stars": 4682,
+      "forks": 697,
+      "language": "Python",
+      "growth": {
+        "rank": 13,
+        "stars_per_day": 528.88,
+        "created_at": "2026-12-08T10:52:45Z",
+        "pushed_at": "2026-12-09T10:21:23Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -313,103 +369,20 @@
         "c++",
         "rising"
       ],
-      "badge": "Rising #12",
-      "featured": true,
+      "badge": "Rising #14",
+      "featured": false,
       "category_cn": "自动化",
       "icon": "WS",
       "desc_cn": "这是一个 自动化 方向的 C++ 开源项目，主要用于：Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https…",
-      "stars": 7568,
-      "forks": 491,
+      "stars": 7608,
+      "forks": 493,
       "language": "C++",
       "growth": {
-        "rank": 12,
-        "stars_per_day": 534.45,
+        "rank": 14,
+        "stars_per_day": 509.0,
         "created_at": "2026-12-02T08:36:55Z",
         "pushed_at": "2026-12-14T17:31:07Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
-      }
-    },
-    {
-      "name": "ACE-Music/ACE-Music-V1-Flash",
-      "category": "AI Agents",
-      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-      "tags": [
-        "python",
-        "llama-cpp",
-        "local-ai",
-        "looped-transformer",
-        "rising"
-      ],
-      "badge": "Rising #13",
-      "featured": false,
-      "category_cn": "AI 智能体",
-      "icon": "AC",
-      "desc_cn": "这是一个 AI 智能体 方向的 Python 开源项目，主要用于：ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-      "stars": 2837,
-      "forks": 233,
-      "language": "Python",
-      "growth": {
-        "rank": 13,
-        "stars_per_day": 531.51,
-        "created_at": "2026-12-11T04:21:45Z",
-        "pushed_at": "2026-12-16T09:16:13Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
-      }
-    },
-    {
-      "name": "RitOnchain/awesome-free-ai-apis",
-      "category": "AI Agents",
-      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-      "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-      "tags": [
-        "python",
-        "awesome-list",
-        "free-llm-api",
-        "rising"
-      ],
-      "badge": "Rising #14",
-      "featured": false,
-      "category_cn": "AI 智能体",
-      "icon": "AW",
-      "desc_cn": "这是一个 AI 智能体 方向的 Python 开源项目，主要用于：Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-      "stars": 3021,
-      "forks": 360,
-      "language": "Python",
-      "growth": {
-        "rank": 14,
-        "stars_per_day": 513.81,
-        "created_at": "2026-12-10T15:21:20Z",
-        "pushed_at": "2026-12-10T21:54:21Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
-      }
-    },
-    {
-      "name": "Misakago/langcore-live2d-studio",
-      "category": "Web Frameworks",
-      "url": "https://github.com/Misakago/langcore-live2d-studio",
-      "desc": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台.",
-      "tags": [
-        "typescript",
-        "2d-animation",
-        "agent-skills",
-        "ai-agent",
-        "rising"
-      ],
-      "badge": "Rising #15",
-      "featured": false,
-      "category_cn": "建站框架",
-      "icon": "LA",
-      "desc_cn": "这是一个 建站框架 方向的 TypeScript 开源项目，主要用于：LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台.",
-      "stars": 3500,
-      "forks": 393,
-      "language": "TypeScript",
-      "growth": {
-        "rank": 15,
-        "stars_per_day": 499.48,
-        "created_at": "2026-12-09T12:17:22Z",
-        "pushed_at": "2026-12-15T15:01:01Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -424,20 +397,20 @@
         "data-brokers",
         "rising"
       ],
-      "badge": "Rising #16",
+      "badge": "Rising #15",
       "featured": false,
       "category_cn": "数据分析",
       "icon": "FC",
       "desc_cn": "这是一个 数据分析 方向的 Python 开源项目，主要用于：f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "stars": 9795,
-      "forks": 733,
+      "stars": 10236,
+      "forks": 753,
       "language": "Python",
       "growth": {
-        "rank": 16,
-        "stars_per_day": 495.34,
+        "rank": 15,
+        "stars_per_day": 497.84,
         "created_at": "2026-11-26T17:53:07Z",
-        "pushed_at": "2026-12-16T12:09:55Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "pushed_at": "2026-12-16T19:56:03Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -452,20 +425,75 @@
         "gpu-driver",
         "rising"
       ],
-      "badge": "Rising #17",
+      "badge": "Rising #16",
       "featured": false,
       "category_cn": "数据分析",
       "icon": "NV",
       "desc_cn": "这是一个 数据分析 方向的 Rust 开源项目，主要用于：Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility.",
-      "stars": 8951,
-      "forks": 1118,
+      "stars": 9218,
+      "forks": 1152,
       "language": "Rust",
       "growth": {
-        "rank": 17,
-        "stars_per_day": 479.78,
+        "rank": 16,
+        "stars_per_day": 474.1,
         "created_at": "2026-11-27T20:42:34Z",
-        "pushed_at": "2026-12-16T12:11:50Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "pushed_at": "2026-12-17T02:36:18Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
+      }
+    },
+    {
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "category": "AI Agents",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "tags": [
+        "python",
+        "awesome-list",
+        "free-llm-api",
+        "rising"
+      ],
+      "badge": "Rising #17",
+      "featured": false,
+      "category_cn": "AI 智能体",
+      "icon": "AW",
+      "desc_cn": "这是一个 AI 智能体 方向的 Python 开源项目，主要用于：Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "stars": 3067,
+      "forks": 366,
+      "language": "Python",
+      "growth": {
+        "rank": 17,
+        "stars_per_day": 460.09,
+        "created_at": "2026-12-10T15:21:20Z",
+        "pushed_at": "2026-12-10T21:54:21Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
+      }
+    },
+    {
+      "name": "Misakago/langcore-live2d-studio",
+      "category": "Web Frameworks",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "desc": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台.",
+      "tags": [
+        "typescript",
+        "2d-animation",
+        "agent-skills",
+        "ai-agent",
+        "rising"
+      ],
+      "badge": "Rising #18",
+      "featured": false,
+      "category_cn": "建站框架",
+      "icon": "LA",
+      "desc_cn": "这是一个 建站框架 方向的 TypeScript 开源项目，主要用于：LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台.",
+      "stars": 3563,
+      "forks": 399,
+      "language": "TypeScript",
+      "growth": {
+        "rank": 18,
+        "stars_per_day": 457.15,
+        "created_at": "2026-12-09T12:17:22Z",
+        "pushed_at": "2026-12-15T15:01:01Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -476,20 +504,20 @@
       "tags": [
         "rising"
       ],
-      "badge": "Rising #18",
+      "badge": "Rising #19",
       "featured": false,
       "category_cn": "AI 智能体",
       "icon": "AG",
       "desc_cn": "这是一个 AI 智能体 方向的 开源 开源项目，主要用于：Agent skills.",
-      "stars": 19251,
-      "forks": 1303,
+      "stars": 19840,
+      "forks": 1359,
       "language": null,
       "growth": {
-        "rank": 18,
-        "stars_per_day": 449.6,
+        "rank": 19,
+        "stars_per_day": 455.0,
         "created_at": "2026-11-03T16:50:21Z",
         "pushed_at": "2026-11-30T15:10:47Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -504,100 +532,20 @@
         "codex",
         "rising"
       ],
-      "badge": "Rising #19",
+      "badge": "Rising #20",
       "featured": false,
       "category_cn": "建站框架",
       "icon": "PH",
       "desc_cn": "这是一个 建站框架 方向的 JavaScript 开源项目，主要用于：Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and au…",
-      "stars": 17092,
-      "forks": 1697,
+      "stars": 17476,
+      "forks": 1737,
       "language": "JavaScript",
       "growth": {
-        "rank": 19,
-        "stars_per_day": 440.27,
-        "created_at": "2026-11-07T16:45:16Z",
-        "pushed_at": "2026-12-16T12:07:45Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
-      }
-    },
-    {
-      "name": "anshpay/simbox",
-      "category": "Web Frameworks",
-      "url": "https://github.com/anshpay/simbox",
-      "desc": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
-      "tags": [
-        "python",
-        "apple",
-        "devtools",
-        "ios-simulator",
-        "rising"
-      ],
-      "badge": "Rising #20",
-      "featured": false,
-      "category_cn": "建站框架",
-      "icon": "SI",
-      "desc_cn": "这是一个 建站框架 方向的 Python 开源项目，主要用于：Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
-      "stars": 3526,
-      "forks": 321,
-      "language": "Python",
-      "growth": {
         "rank": 20,
-        "stars_per_day": 439.28,
-        "created_at": "2026-12-08T11:49:20Z",
-        "pushed_at": "2026-12-15T12:03:37Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
-      }
-    },
-    {
-      "name": "microsoft/FreeHand",
-      "category": "AI Agents",
-      "url": "https://github.com/microsoft/FreeHand",
-      "desc": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the…",
-      "tags": [
-        "python",
-        "agent-harness",
-        "agentopt",
-        "ai-agents",
-        "rising"
-      ],
-      "badge": "Rising #21",
-      "featured": false,
-      "category_cn": "AI 智能体",
-      "icon": "FR",
-      "desc_cn": "这是一个 AI 智能体 方向的 Python 开源项目，主要用于：The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the…",
-      "stars": 12464,
-      "forks": 1011,
-      "language": "Python",
-      "growth": {
-        "rank": 21,
-        "stars_per_day": 427.74,
-        "created_at": "2026-11-17T09:07:41Z",
-        "pushed_at": "2026-12-16T07:15:44Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
-      }
-    },
-    {
-      "name": "QwenLM/Qwen-SVG",
-      "category": "Automation",
-      "url": "https://github.com/QwenLM/Qwen-SVG",
-      "desc": "Fast-rising open-source project discovered from recent GitHub activity.",
-      "tags": [
-        "rising"
-      ],
-      "badge": "Rising #22",
-      "featured": false,
-      "category_cn": "自动化",
-      "icon": "QW",
-      "desc_cn": "这是一个 自动化 方向的 开源 开源项目，适合查看源码、功能定位和二次开发价值；原仓库暂未提供更详细的项目简介。",
-      "stars": 3391,
-      "forks": 143,
-      "language": null,
-      "growth": {
-        "rank": 22,
-        "stars_per_day": 427.67,
-        "created_at": "2026-12-08T14:10:15Z",
-        "pushed_at": "2026-12-11T06:28:27Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "stars_per_day": 441.23,
+        "created_at": "2026-11-07T16:45:16Z",
+        "pushed_at": "2026-12-17T05:35:49Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -612,20 +560,48 @@
         "gpui",
         "rising"
       ],
-      "badge": "Rising #23",
+      "badge": "Rising #21",
       "featured": false,
       "category_cn": "建站框架",
       "icon": "AR",
       "desc_cn": "这是一个 建站框架 方向的 Rust 开源项目，主要用于：A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-      "stars": 15838,
-      "forks": 660,
+      "stars": 16520,
+      "forks": 690,
       "language": "Rust",
       "growth": {
-        "rank": 23,
-        "stars_per_day": 419.32,
+        "rank": 21,
+        "stars_per_day": 428.45,
         "created_at": "2026-11-08T17:57:47Z",
-        "pushed_at": "2026-12-16T10:48:55Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "pushed_at": "2026-12-17T05:13:27Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
+      }
+    },
+    {
+      "name": "microsoft/FreeHand",
+      "category": "AI Agents",
+      "url": "https://github.com/microsoft/FreeHand",
+      "desc": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the…",
+      "tags": [
+        "python",
+        "agent-harness",
+        "agentopt",
+        "ai-agents",
+        "rising"
+      ],
+      "badge": "Rising #22",
+      "featured": false,
+      "category_cn": "AI 智能体",
+      "icon": "FR",
+      "desc_cn": "这是一个 AI 智能体 方向的 Python 开源项目，主要用于：The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the…",
+      "stars": 12682,
+      "forks": 1028,
+      "language": "Python",
+      "growth": {
+        "rank": 22,
+        "stars_per_day": 423.78,
+        "created_at": "2026-11-17T09:07:41Z",
+        "pushed_at": "2026-12-17T02:05:02Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -640,20 +616,48 @@
         "kubernetes",
         "rising"
       ],
-      "badge": "Rising #24",
+      "badge": "Rising #23",
       "featured": false,
       "category_cn": "部署托管",
       "icon": "KI",
       "desc_cn": "这是一个 部署托管 方向的 Rust 开源项目，主要用于：Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers.",
-      "stars": 18128,
-      "forks": 905,
+      "stars": 18215,
+      "forks": 909,
       "language": "Rust",
       "growth": {
-        "rank": 24,
-        "stars_per_day": 413.46,
+        "rank": 23,
+        "stars_per_day": 408.12,
         "created_at": "2026-11-02T16:11:30Z",
-        "pushed_at": "2026-12-16T12:00:44Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "pushed_at": "2026-12-16T20:24:07Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
+      }
+    },
+    {
+      "name": "anshpay/simbox",
+      "category": "Web Frameworks",
+      "url": "https://github.com/anshpay/simbox",
+      "desc": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
+      "tags": [
+        "python",
+        "apple",
+        "devtools",
+        "ios-simulator",
+        "rising"
+      ],
+      "badge": "Rising #24",
+      "featured": false,
+      "category_cn": "建站框架",
+      "icon": "SI",
+      "desc_cn": "这是一个 建站框架 方向的 Python 开源项目，主要用于：Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
+      "stars": 3588,
+      "forks": 332,
+      "language": "Python",
+      "growth": {
+        "rank": 24,
+        "stars_per_day": 407.11,
+        "created_at": "2026-12-08T11:49:20Z",
+        "pushed_at": "2026-12-17T07:18:41Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -672,68 +676,67 @@
       "category_cn": "AI 智能体",
       "icon": "LL",
       "desc_cn": "这是一个 AI 智能体 方向的 Assembly 开源项目，主要用于：Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB V…",
-      "stars": 8651,
-      "forks": 1293,
+      "stars": 8771,
+      "forks": 1313,
       "language": "Assembly",
       "growth": {
         "rank": 25,
-        "stars_per_day": 407.92,
+        "stars_per_day": 398.79,
         "created_at": "2026-11-25T07:28:51Z",
-        "pushed_at": "2026-12-16T11:20:32Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "pushed_at": "2026-12-17T06:46:45Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
-      "name": "sai2fast/zword",
-      "category": "AI Agents",
-      "url": "https://github.com/sai2fast/zword",
-      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "name": "QwenLM/Qwen-SVG",
+      "category": "Automation",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "desc": "Fast-rising open-source project discovered from recent GitHub activity.",
       "tags": [
-        "rust",
         "rising"
       ],
       "badge": "Rising #26",
       "featured": false,
-      "category_cn": "AI 智能体",
-      "icon": "ZW",
-      "desc_cn": "这是一个 AI 智能体 方向的 Rust 开源项目，主要用于：The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-      "stars": 3120,
-      "forks": 387,
-      "language": "Rust",
+      "category_cn": "自动化",
+      "icon": "QW",
+      "desc_cn": "这是一个 自动化 方向的 开源 开源项目，适合查看源码、功能定位和二次开发价值；原仓库暂未提供更详细的项目简介。",
+      "stars": 3445,
+      "forks": 146,
+      "language": null,
       "growth": {
         "rank": 26,
-        "stars_per_day": 338.06,
-        "created_at": "2026-12-07T06:58:03Z",
-        "pushed_at": "2026-12-16T00:51:10Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "stars_per_day": 395.27,
+        "created_at": "2026-12-08T14:10:15Z",
+        "pushed_at": "2026-12-11T06:28:27Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
-      "name": "nexu-io/opengame",
-      "category": "AI Agents",
-      "url": "https://github.com/nexu-io/opengame",
-      "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-gam…",
+      "name": "gelenmedya/rustyfiles",
+      "category": "Web Frameworks",
+      "url": "https://github.com/gelenmedya/rustyfiles",
+      "desc": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Ru…",
       "tags": [
-        "typescript",
-        "agent-skills",
-        "ai-agents",
-        "ai-game-generator",
+        "rust",
+        "archive-manager",
+        "desktop-app",
+        "dual-pane",
         "rising"
       ],
       "badge": "Rising #27",
       "featured": false,
-      "category_cn": "AI 智能体",
-      "icon": "OP",
-      "desc_cn": "这是一个 AI 智能体 方向的 TypeScript 开源项目，主要用于：The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-gam…",
-      "stars": 7031,
-      "forks": 1045,
-      "language": "TypeScript",
+      "category_cn": "建站框架",
+      "icon": "RU",
+      "desc_cn": "这是一个 建站框架 方向的 Rust 开源项目，主要用于：A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Ru…",
+      "stars": 13472,
+      "forks": 792,
+      "language": "Rust",
       "growth": {
         "rank": 27,
-        "stars_per_day": 333.57,
-        "created_at": "2026-11-25T10:35:45Z",
-        "pushed_at": "2026-12-16T12:26:52Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "stars_per_day": 341.29,
+        "created_at": "2026-11-07T19:58:59Z",
+        "pushed_at": "2026-12-17T06:25:26Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -753,43 +756,68 @@
       "category_cn": "建站框架",
       "icon": "HG",
       "desc_cn": "这是一个 建站框架 方向的 Rust 开源项目，主要用于：Plug-in media player.",
-      "stars": 14274,
-      "forks": 9813,
+      "stars": 14301,
+      "forks": 9821,
       "language": "Rust",
       "growth": {
         "rank": 28,
-        "stars_per_day": 332.47,
+        "stars_per_day": 327.11,
         "created_at": "2026-11-03T14:04:27Z",
         "pushed_at": "2026-12-14T10:08:43Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
-      "name": "gelenmedya/rustyfiles",
-      "category": "Web Frameworks",
-      "url": "https://github.com/gelenmedya/rustyfiles",
-      "desc": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Ru…",
+      "name": "nexu-io/opengame",
+      "category": "AI Agents",
+      "url": "https://github.com/nexu-io/opengame",
+      "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-gam…",
       "tags": [
-        "rust",
-        "archive-manager",
-        "desktop-app",
-        "dual-pane",
+        "typescript",
+        "agent-skills",
+        "ai-agents",
+        "ai-game-generator",
         "rising"
       ],
       "badge": "Rising #29",
       "featured": false,
-      "category_cn": "建站框架",
-      "icon": "RU",
-      "desc_cn": "这是一个 建站框架 方向的 Rust 开源项目，主要用于：A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Ru…",
-      "stars": 12542,
-      "forks": 738,
-      "language": "Rust",
+      "category_cn": "AI 智能体",
+      "icon": "OP",
+      "desc_cn": "这是一个 AI 智能体 方向的 TypeScript 开源项目，主要用于：The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-gam…",
+      "stars": 7074,
+      "forks": 1051,
+      "language": "TypeScript",
       "growth": {
         "rank": 29,
-        "stars_per_day": 324.19,
-        "created_at": "2026-11-07T19:58:59Z",
-        "pushed_at": "2026-12-16T12:01:43Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "stars_per_day": 323.54,
+        "created_at": "2026-11-25T10:35:45Z",
+        "pushed_at": "2026-12-17T06:42:41Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
+      }
+    },
+    {
+      "name": "sai2fast/zword",
+      "category": "AI Agents",
+      "url": "https://github.com/sai2fast/zword",
+      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "tags": [
+        "rust",
+        "rising"
+      ],
+      "badge": "Rising #30",
+      "featured": false,
+      "category_cn": "AI 智能体",
+      "icon": "ZW",
+      "desc_cn": "这是一个 AI 智能体 方向的 Rust 开源项目，主要用于：The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "stars": 3178,
+      "forks": 391,
+      "language": "Rust",
+      "growth": {
+        "rank": 30,
+        "stars_per_day": 317.3,
+        "created_at": "2026-12-07T06:58:03Z",
+        "pushed_at": "2026-12-16T00:51:10Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -804,48 +832,20 @@
         "agentic-engineering",
         "rising"
       ],
-      "badge": "Rising #30",
+      "badge": "Rising #31",
       "featured": false,
       "category_cn": "AI 智能体",
       "icon": "10",
       "desc_cn": "这是一个 AI 智能体 方向的 JavaScript 开源项目，主要用于：100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code.",
-      "stars": 7435,
-      "forks": 537,
+      "stars": 7559,
+      "forks": 541,
       "language": "JavaScript",
       "growth": {
-        "rank": 30,
-        "stars_per_day": 322.46,
-        "created_at": "2026-11-23T11:06:07Z",
-        "pushed_at": "2026-12-16T12:17:11Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
-      }
-    },
-    {
-      "name": "Covex-Code/covex-neuron",
-      "category": "AI Agents",
-      "url": "https://github.com/Covex-Code/covex-neuron",
-      "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
-      "tags": [
-        "python",
-        "aws-trainium",
-        "llm-inference",
-        "mixture-of-experts",
-        "rising"
-      ],
-      "badge": "Rising #31",
-      "featured": false,
-      "category_cn": "AI 智能体",
-      "icon": "CO",
-      "desc_cn": "这是一个 AI 智能体 方向的 Python 开源项目，主要用于：Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
-      "stars": 3475,
-      "forks": 1804,
-      "language": "Python",
-      "growth": {
         "rank": 31,
-        "stars_per_day": 317.88,
-        "created_at": "2026-12-05T14:06:06Z",
-        "pushed_at": "2026-12-16T11:12:45Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "stars_per_day": 317.03,
+        "created_at": "2026-11-23T11:06:07Z",
+        "pushed_at": "2026-12-16T13:10:51Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -865,40 +865,43 @@
       "category_cn": "AI 智能体",
       "icon": "FA",
       "desc_cn": "这是一个 AI 智能体 方向的 Rust 开源项目，主要用于：Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI,…",
-      "stars": 7664,
-      "forks": 604,
+      "stars": 7687,
+      "forks": 607,
       "language": "Rust",
       "growth": {
         "rank": 32,
-        "stars_per_day": 307.69,
+        "stars_per_day": 299.17,
         "created_at": "2026-11-21T14:40:27Z",
         "pushed_at": "2026-12-13T01:03:27Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
-      "name": "MiniMax-AI/MFlashKV",
-      "category": "Automation",
-      "url": "https://github.com/MiniMax-AI/MFlashKV",
-      "desc": "Fast-rising open-source project discovered from recent GitHub activity.",
+      "name": "Covex-Code/covex-neuron",
+      "category": "AI Agents",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
       "tags": [
-        "c++",
+        "python",
+        "aws-trainium",
+        "llm-inference",
+        "mixture-of-experts",
         "rising"
       ],
       "badge": "Rising #33",
       "featured": false,
-      "category_cn": "自动化",
-      "icon": "MF",
-      "desc_cn": "这是一个 自动化 方向的 C++ 开源项目，适合查看源码、功能定位和二次开发价值；原仓库暂未提供更详细的项目简介。",
-      "stars": 3274,
-      "forks": 352,
-      "language": "C++",
+      "category_cn": "AI 智能体",
+      "icon": "CO",
+      "desc_cn": "这是一个 AI 智能体 方向的 Python 开源项目，主要用于：Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+      "stars": 3471,
+      "forks": 1802,
+      "language": "Python",
       "growth": {
         "rank": 33,
-        "stars_per_day": 290.77,
-        "created_at": "2026-12-05T06:13:39Z",
-        "pushed_at": "2026-12-15T18:33:23Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "stars_per_day": 296.2,
+        "created_at": "2026-12-05T14:06:06Z",
+        "pushed_at": "2026-12-16T11:12:45Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -915,40 +918,40 @@
       "category_cn": "自动化",
       "icon": "TE",
       "desc_cn": "这是一个 自动化 方向的 Kotlin 开源项目，主要用于：基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块.",
-      "stars": 9958,
-      "forks": 604,
+      "stars": 10161,
+      "forks": 612,
       "language": "Kotlin",
       "growth": {
         "rank": 34,
-        "stars_per_day": 282.48,
+        "stars_per_day": 281.95,
         "created_at": "2026-11-11T06:25:10Z",
         "pushed_at": "2026-12-16T10:27:30Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
-      "name": "openai/mcpfs",
-      "category": "AI Agents",
-      "url": "https://github.com/openai/mcpfs",
-      "desc": "MCP Filesystem Tools.",
+      "name": "MiniMax-AI/MFlashKV",
+      "category": "Automation",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "desc": "Fast-rising open-source project discovered from recent GitHub activity.",
       "tags": [
-        "rust",
+        "c++",
         "rising"
       ],
       "badge": "Rising #35",
       "featured": false,
-      "category_cn": "AI 智能体",
-      "icon": "MC",
-      "desc_cn": "这是一个 AI 智能体 方向的 Rust 开源项目，主要用于：MCP Filesystem Tools.",
-      "stars": 4014,
-      "forks": 227,
-      "language": "Rust",
+      "category_cn": "自动化",
+      "icon": "MF",
+      "desc_cn": "这是一个 自动化 方向的 C++ 开源项目，适合查看源码、功能定位和二次开发价值；原仓库暂未提供更详细的项目简介。",
+      "stars": 3304,
+      "forks": 357,
+      "language": "C++",
       "growth": {
         "rank": 35,
-        "stars_per_day": 275.56,
-        "created_at": "2026-12-01T22:52:12Z",
-        "pushed_at": "2026-12-01T22:52:24Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "stars_per_day": 274.27,
+        "created_at": "2026-12-05T06:13:39Z",
+        "pushed_at": "2026-12-15T18:33:23Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -965,40 +968,68 @@
       "category_cn": "自动化",
       "icon": "UN",
       "desc_cn": "这是一个 自动化 方向的 Python 开源项目，主要用于：ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。.",
-      "stars": 8533,
-      "forks": 1778,
+      "stars": 8589,
+      "forks": 1788,
       "language": "Python",
       "growth": {
         "rank": 36,
-        "stars_per_day": 274.82,
+        "stars_per_day": 269.79,
         "created_at": "2026-11-15T11:16:46Z",
         "pushed_at": "2026-11-29T07:19:49Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
-      "name": "Reukix/Reloc",
-      "category": "Automation",
-      "url": "https://github.com/Reukix/Reloc",
-      "desc": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA).",
+      "name": "doorlessai/explainer-video",
+      "category": "AI Agents",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "desc": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Cl…",
       "tags": [
-        "swift",
+        "html",
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
         "rising"
       ],
       "badge": "Rising #37",
       "featured": false,
-      "category_cn": "自动化",
-      "icon": "RE",
-      "desc_cn": "这是一个 自动化 方向的 Swift 开源项目，主要用于：iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA).",
-      "stars": 5538,
-      "forks": 1648,
-      "language": "Swift",
+      "category_cn": "AI 智能体",
+      "icon": "EX",
+      "desc_cn": "这是一个 AI 智能体 方向的 HTML 开源项目，主要用于：Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Cl…",
+      "stars": 2883,
+      "forks": 435,
+      "language": "HTML",
       "growth": {
         "rank": 37,
-        "stars_per_day": 266.37,
-        "created_at": "2026-11-25T17:29:48Z",
-        "pushed_at": "2026-11-30T07:42:12Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "stars_per_day": 266.32,
+        "created_at": "2026-12-06T11:32:02Z",
+        "pushed_at": "2026-12-16T10:26:59Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
+      }
+    },
+    {
+      "name": "openai/mcpfs",
+      "category": "AI Agents",
+      "url": "https://github.com/openai/mcpfs",
+      "desc": "MCP Filesystem Tools.",
+      "tags": [
+        "rust",
+        "rising"
+      ],
+      "badge": "Rising #38",
+      "featured": false,
+      "category_cn": "AI 智能体",
+      "icon": "MC",
+      "desc_cn": "这是一个 AI 智能体 方向的 Rust 开源项目，主要用于：MCP Filesystem Tools.",
+      "stars": 4042,
+      "forks": 229,
+      "language": "Rust",
+      "growth": {
+        "rank": 38,
+        "stars_per_day": 263.27,
+        "created_at": "2026-12-01T22:52:12Z",
+        "pushed_at": "2026-12-01T22:52:24Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -1010,20 +1041,45 @@
         "swift",
         "rising"
       ],
-      "badge": "Rising #38",
+      "badge": "Rising #39",
       "featured": false,
       "category_cn": "数据分析",
       "icon": "GE",
       "desc_cn": "这是一个 数据分析 方向的 Swift 开源项目，主要用于：An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
-      "stars": 9868,
-      "forks": 2838,
+      "stars": 9920,
+      "forks": 2839,
       "language": "Swift",
       "growth": {
-        "rank": 38,
-        "stars_per_day": 264.56,
+        "rank": 39,
+        "stars_per_day": 260.46,
         "created_at": "2026-11-09T05:15:48Z",
         "pushed_at": "2026-12-03T05:31:49Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
+      }
+    },
+    {
+      "name": "Reukix/Reloc",
+      "category": "Automation",
+      "url": "https://github.com/Reukix/Reloc",
+      "desc": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA).",
+      "tags": [
+        "swift",
+        "rising"
+      ],
+      "badge": "Rising #40",
+      "featured": false,
+      "category_cn": "自动化",
+      "icon": "RE",
+      "desc_cn": "这是一个 自动化 方向的 Swift 开源项目，主要用于：iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA).",
+      "stars": 5557,
+      "forks": 1653,
+      "language": "Swift",
+      "growth": {
+        "rank": 40,
+        "stars_per_day": 257.54,
+        "created_at": "2026-11-25T17:29:48Z",
+        "pushed_at": "2026-11-30T07:42:12Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -1036,20 +1092,20 @@
         "krispy-tools",
         "rising"
       ],
-      "badge": "Rising #39",
+      "badge": "Rising #41",
       "featured": false,
       "category_cn": "自动化",
       "icon": "WI",
       "desc_cn": "这是一个 自动化 方向的 C++ 开源项目，主要用于：Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer…",
-      "stars": 7600,
-      "forks": 626,
+      "stars": 7674,
+      "forks": 628,
       "language": "C++",
       "growth": {
-        "rank": 39,
-        "stars_per_day": 255.82,
+        "rank": 41,
+        "stars_per_day": 251.65,
         "created_at": "2026-11-16T19:28:29Z",
         "pushed_at": "2026-12-14T19:58:32Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -1061,20 +1117,20 @@
         "python",
         "rising"
       ],
-      "badge": "Rising #40",
+      "badge": "Rising #42",
       "featured": false,
       "category_cn": "自动化",
       "icon": "UN",
       "desc_cn": "这是一个 自动化 方向的 Python 开源项目，主要用于：Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything.",
-      "stars": 5441,
-      "forks": 432,
+      "stars": 5514,
+      "forks": 438,
       "language": "Python",
       "growth": {
-        "rank": 40,
-        "stars_per_day": 254.59,
+        "rank": 42,
+        "stars_per_day": 248.85,
         "created_at": "2026-11-25T03:33:15Z",
         "pushed_at": "2026-12-16T06:53:11Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -1086,20 +1142,20 @@
         "c",
         "rising"
       ],
-      "badge": "Rising #41",
+      "badge": "Rising #43",
       "featured": false,
       "category_cn": "自动化",
       "icon": "XN",
       "desc_cn": "这是一个 自动化 方向的 C 开源项目，主要用于：XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux).",
-      "stars": 6598,
+      "stars": 6625,
       "forks": 401,
       "language": "C",
       "growth": {
-        "rank": 41,
-        "stars_per_day": 252.9,
+        "rank": 43,
+        "stars_per_day": 246.5,
         "created_at": "2026-11-20T10:18:31Z",
-        "pushed_at": "2026-12-14T12:01:07Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "pushed_at": "2026-12-16T20:48:44Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -1114,20 +1170,20 @@
         "macos",
         "rising"
       ],
-      "badge": "Rising #42",
+      "badge": "Rising #44",
       "featured": false,
       "category_cn": "AI 智能体",
       "icon": "RE",
       "desc_cn": "这是一个 AI 智能体 方向的 Go 开源项目，主要用于：Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机.",
-      "stars": 4527,
-      "forks": 374,
+      "stars": 4573,
+      "forks": 380,
       "language": "Go",
       "growth": {
-        "rank": 42,
-        "stars_per_day": 250.44,
+        "rank": 44,
+        "stars_per_day": 242.44,
         "created_at": "2026-11-28T10:38:22Z",
-        "pushed_at": "2026-12-16T05:30:56Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "pushed_at": "2026-12-16T22:55:33Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -1139,20 +1195,20 @@
         "javascript",
         "rising"
       ],
-      "badge": "Rising #43",
+      "badge": "Rising #45",
       "featured": false,
       "category_cn": "AI 智能体",
       "icon": "PI",
       "desc_cn": "这是一个 AI 智能体 方向的 JavaScript 开源项目，主要用于：An Agent Skill for making pixel art games and animations.",
-      "stars": 3072,
-      "forks": 239,
+      "stars": 3110,
+      "forks": 241,
       "language": "JavaScript",
       "growth": {
-        "rank": 43,
-        "stars_per_day": 246.1,
+        "rank": 45,
+        "stars_per_day": 234.37,
         "created_at": "2026-12-04T00:52:37Z",
         "pushed_at": "2026-12-05T21:00:14Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -1167,20 +1223,20 @@
         "crdt",
         "rising"
       ],
-      "badge": "Rising #44",
+      "badge": "Rising #46",
       "featured": false,
       "category_cn": "文档知识库",
       "icon": "MR",
       "desc_cn": "这是一个 文档知识库 方向的 TypeScript 开源项目，主要用于：There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing…",
-      "stars": 3235,
-      "forks": 252,
+      "stars": 3321,
+      "forks": 256,
       "language": "TypeScript",
       "growth": {
-        "rank": 44,
-        "stars_per_day": 231.28,
+        "rank": 46,
+        "stars_per_day": 224.79,
         "created_at": "2026-12-02T12:46:30Z",
         "pushed_at": "2026-12-12T22:49:07Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -1195,20 +1251,20 @@
         "codex",
         "rising"
       ],
-      "badge": "Rising #45",
+      "badge": "Rising #47",
       "featured": false,
       "category_cn": "建站框架",
       "icon": "AG",
       "desc_cn": "这是一个 建站框架 方向的 JavaScript 开源项目，主要用于：Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板.",
-      "stars": 6666,
-      "forks": 372,
+      "stars": 6733,
+      "forks": 378,
       "language": "JavaScript",
       "growth": {
-        "rank": 45,
-        "stars_per_day": 225.05,
+        "rank": 47,
+        "stars_per_day": 221.43,
         "created_at": "2026-11-16T21:35:31Z",
         "pushed_at": "2026-12-16T11:51:12Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -1220,48 +1276,20 @@
         "typescript",
         "rising"
       ],
-      "badge": "Rising #46",
+      "badge": "Rising #48",
       "featured": false,
       "category_cn": "建站框架",
       "icon": "UN",
       "desc_cn": "这是一个 建站框架 方向的 TypeScript 开源项目，主要用于：A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
-      "stars": 7483,
+      "stars": 7504,
       "forks": 604,
       "language": "TypeScript",
       "growth": {
-        "rank": 46,
-        "stars_per_day": 222.72,
+        "rank": 48,
+        "stars_per_day": 218.23,
         "created_at": "2026-11-12T22:06:00Z",
         "pushed_at": "2026-12-15T22:55:49Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
-      }
-    },
-    {
-      "name": "google/anneal",
-      "category": "Automation",
-      "url": "https://github.com/google/anneal",
-      "desc": "Formal verification for Rust programs in Lean 4.",
-      "tags": [
-        "lean",
-        "formal-verification",
-        "lean4",
-        "rust",
-        "rising"
-      ],
-      "badge": "Rising #47",
-      "featured": false,
-      "category_cn": "自动化",
-      "icon": "AN",
-      "desc_cn": "这是一个 自动化 方向的 Lean 开源项目，主要用于：Formal verification for Rust programs in Lean 4.",
-      "stars": 4661,
-      "forks": 150,
-      "language": "Lean",
-      "growth": {
-        "rank": 47,
-        "stars_per_day": 214.28,
-        "created_at": "2026-11-24T18:24:40Z",
-        "pushed_at": "2026-12-16T03:10:59Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -1276,20 +1304,48 @@
         "antigravity",
         "rising"
       ],
-      "badge": "Rising #48",
+      "badge": "Rising #49",
       "featured": false,
       "category_cn": "AI 智能体",
       "icon": "AG",
       "desc_cn": "这是一个 AI 智能体 方向的 TypeScript 开源项目，主要用于：Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or di…",
-      "stars": 5789,
-      "forks": 286,
+      "stars": 5839,
+      "forks": 289,
       "language": "TypeScript",
       "growth": {
-        "rank": 48,
-        "stars_per_day": 211.96,
+        "rank": 49,
+        "stars_per_day": 207.8,
         "created_at": "2026-11-19T04:58:46Z",
-        "pushed_at": "2026-12-16T10:23:23Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "pushed_at": "2026-12-16T13:41:03Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
+      }
+    },
+    {
+      "name": "google/anneal",
+      "category": "Automation",
+      "url": "https://github.com/google/anneal",
+      "desc": "Formal verification for Rust programs in Lean 4.",
+      "tags": [
+        "lean",
+        "formal-verification",
+        "lean4",
+        "rust",
+        "rising"
+      ],
+      "badge": "Rising #50",
+      "featured": false,
+      "category_cn": "自动化",
+      "icon": "AN",
+      "desc_cn": "这是一个 自动化 方向的 Lean 开源项目，主要用于：Formal verification for Rust programs in Lean 4.",
+      "stars": 4680,
+      "forks": 154,
+      "language": "Lean",
+      "growth": {
+        "rank": 50,
+        "stars_per_day": 207.64,
+        "created_at": "2026-11-24T18:24:40Z",
+        "pushed_at": "2026-12-16T23:48:22Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -1302,20 +1358,45 @@
         "skills",
         "rising"
       ],
-      "badge": "Rising #49",
+      "badge": "Rising #51",
       "featured": false,
       "category_cn": "内容 CMS",
       "icon": "SK",
       "desc_cn": "这是一个 内容 CMS 方向的 Markdown 开源项目，主要用于：Making things with agents.",
-      "stars": 3380,
-      "forks": 151,
+      "stars": 3443,
+      "forks": 154,
       "language": "Markdown",
       "growth": {
-        "rank": 49,
-        "stars_per_day": 208.96,
+        "rank": 51,
+        "stars_per_day": 202.99,
         "created_at": "2026-11-30T08:15:42Z",
         "pushed_at": "2026-12-11T08:53:32Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
+      }
+    },
+    {
+      "name": "Lemxy/WinRust",
+      "category": "Docs & Knowledge",
+      "url": "https://github.com/Lemxy/WinRust",
+      "desc": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+      "tags": [
+        "rust",
+        "rising"
+      ],
+      "badge": "Rising #52",
+      "featured": false,
+      "category_cn": "文档知识库",
+      "icon": "WI",
+      "desc_cn": "这是一个 文档知识库 方向的 Rust 开源项目，主要用于：Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+      "stars": 5832,
+      "forks": 395,
+      "language": "Rust",
+      "growth": {
+        "rank": 52,
+        "stars_per_day": 196.34,
+        "created_at": "2026-11-17T14:27:06Z",
+        "pushed_at": "2026-12-17T06:43:30Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -1330,45 +1411,20 @@
         "developer-tools",
         "rising"
       ],
-      "badge": "Rising #50",
+      "badge": "Rising #53",
       "featured": false,
       "category_cn": "建站框架",
       "icon": "OB",
       "desc_cn": "这是一个 建站框架 方向的 JavaScript 开源项目，主要用于：Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0).",
-      "stars": 5748,
-      "forks": 270,
+      "stars": 5792,
+      "forks": 274,
       "language": "JavaScript",
       "growth": {
-        "rank": 50,
-        "stars_per_day": 195.5,
+        "rank": 53,
+        "stars_per_day": 191.87,
         "created_at": "2026-11-17T02:50:21Z",
         "pushed_at": "2026-12-15T11:09:41Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
-      }
-    },
-    {
-      "name": "Lemxy/WinRust",
-      "category": "Docs & Knowledge",
-      "url": "https://github.com/Lemxy/WinRust",
-      "desc": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
-      "tags": [
-        "rust",
-        "rising"
-      ],
-      "badge": "Rising #51",
-      "featured": false,
-      "category_cn": "文档知识库",
-      "icon": "WI",
-      "desc_cn": "这是一个 文档知识库 方向的 Rust 开源项目，主要用于：Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
-      "stars": 5631,
-      "forks": 381,
-      "language": "Rust",
-      "growth": {
-        "rank": 51,
-        "stars_per_day": 194.73,
-        "created_at": "2026-11-17T14:27:06Z",
-        "pushed_at": "2026-12-14T17:15:57Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -1383,20 +1439,20 @@
         "desktop-app",
         "rising"
       ],
-      "badge": "Rising #52",
+      "badge": "Rising #54",
       "featured": false,
       "category_cn": "AI 智能体",
       "icon": "LI",
       "desc_cn": "这是一个 AI 智能体 方向的 TypeScript 开源项目，主要用于：Linger is An Open-Source Personal Agent That Runs Fully on Your PC. We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient mode…",
-      "stars": 7070,
-      "forks": 627,
+      "stars": 6950,
+      "forks": 623,
       "language": "TypeScript",
       "growth": {
-        "rank": 52,
-        "stars_per_day": 194.45,
+        "rank": 54,
+        "stars_per_day": 187.1,
         "created_at": "2026-11-10T03:50:38Z",
-        "pushed_at": "2026-12-16T12:26:50Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "pushed_at": "2026-12-17T06:44:46Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -1408,20 +1464,20 @@
         "javascript",
         "rising"
       ],
-      "badge": "Rising #53",
+      "badge": "Rising #55",
       "featured": false,
       "category_cn": "建站框架",
       "icon": "PA",
       "desc_cn": "这是一个 建站框架 方向的 JavaScript 开源项目，主要用于：Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style.",
-      "stars": 4744,
-      "forks": 461,
+      "stars": 4786,
+      "forks": 468,
       "language": "JavaScript",
       "growth": {
-        "rank": 53,
-        "stars_per_day": 186.05,
+        "rank": 55,
+        "stars_per_day": 182.08,
         "created_at": "2026-11-21T00:29:56Z",
         "pushed_at": "2026-12-15T19:50:40Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -1436,20 +1492,20 @@
         "claude-code",
         "rising"
       ],
-      "badge": "Rising #54",
+      "badge": "Rising #56",
       "featured": false,
       "category_cn": "自动化",
       "icon": "AG",
       "desc_cn": "这是一个 自动化 方向的 TypeScript 开源项目，主要用于：让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。.",
-      "stars": 7457,
-      "forks": 1359,
+      "stars": 7485,
+      "forks": 1361,
       "language": "TypeScript",
       "growth": {
-        "rank": 54,
-        "stars_per_day": 172.68,
+        "rank": 56,
+        "stars_per_day": 170.23,
         "created_at": "2026-11-03T08:02:11Z",
-        "pushed_at": "2026-12-16T02:31:29Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "pushed_at": "2026-12-17T02:07:32Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -1461,20 +1517,20 @@
         "typescript",
         "rising"
       ],
-      "badge": "Rising #55",
+      "badge": "Rising #57",
       "featured": false,
       "category_cn": "自动化",
       "icon": "CH",
       "desc_cn": "这是一个 自动化 方向的 TypeScript 开源项目，主要用于：Chat Demo.",
-      "stars": 5812,
-      "forks": 1429,
+      "stars": 5824,
+      "forks": 1436,
       "language": "TypeScript",
       "growth": {
-        "rank": 55,
-        "stars_per_day": 170.04,
+        "rank": 57,
+        "stars_per_day": 166.56,
         "created_at": "2026-11-12T08:08:19Z",
         "pushed_at": "2026-11-24T11:20:28Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -1486,20 +1542,20 @@
         "typescript",
         "rising"
       ],
-      "badge": "Rising #56",
+      "badge": "Rising #58",
       "featured": false,
       "category_cn": "数据分析",
       "icon": "FR",
       "desc_cn": "这是一个 数据分析 方向的 TypeScript 开源项目，主要用于：白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送.",
-      "stars": 5720,
-      "forks": 694,
+      "stars": 5748,
+      "forks": 695,
       "language": "TypeScript",
       "growth": {
-        "rank": 56,
-        "stars_per_day": 167.55,
+        "rank": 58,
+        "stars_per_day": 164.58,
         "created_at": "2026-11-12T09:08:11Z",
         "pushed_at": "2026-12-16T11:59:56Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -1514,20 +1570,20 @@
         "ai-screen-recorder",
         "rising"
       ],
-      "badge": "Rising #57",
+      "badge": "Rising #59",
       "featured": false,
       "category_cn": "AI 智能体",
       "icon": "CL",
       "desc_cn": "这是一个 AI 智能体 方向的 Rust 开源项目，主要用于：Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
-      "stars": 3991,
-      "forks": 4789,
+      "stars": 3999,
+      "forks": 4790,
       "language": "Rust",
       "growth": {
-        "rank": 57,
-        "stars_per_day": 167.36,
+        "rank": 59,
+        "stars_per_day": 162.34,
         "created_at": "2026-11-22T16:08:49Z",
         "pushed_at": "2026-12-10T23:04:33Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -1542,73 +1598,20 @@
         "ai-testing",
         "rising"
       ],
-      "badge": "Rising #58",
+      "badge": "Rising #60",
       "featured": false,
       "category_cn": "AI 智能体",
       "icon": "MO",
       "desc_cn": "这是一个 AI 智能体 方向的 Python 开源项目，主要用于：AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layo…",
-      "stars": 4797,
-      "forks": 575,
+      "stars": 4896,
+      "forks": 590,
       "language": "Python",
       "growth": {
-        "rank": 58,
-        "stars_per_day": 161.41,
-        "created_at": "2026-11-16T19:11:44Z",
-        "pushed_at": "2026-12-14T09:26:31Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
-      }
-    },
-    {
-      "name": "isaac-btw/AmericasLauncher",
-      "category": "Web Frameworks",
-      "url": "https://github.com/isaac-btw/AmericasLauncher",
-      "desc": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built i…",
-      "tags": [
-        "c#",
-        "launcher",
-        "port",
-        "windows",
-        "rising"
-      ],
-      "badge": "Rising #59",
-      "featured": false,
-      "category_cn": "建站框架",
-      "icon": "AM",
-      "desc_cn": "这是一个 建站框架 方向的 C# 开源项目，主要用于：A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built i…",
-      "stars": 3380,
-      "forks": 300,
-      "language": "C#",
-      "growth": {
-        "rank": 59,
-        "stars_per_day": 160.5,
-        "created_at": "2026-11-25T11:02:41Z",
-        "pushed_at": "2026-12-16T12:24:41Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
-      }
-    },
-    {
-      "name": "JenkinWoo/sheeridVerify",
-      "category": "Automation",
-      "url": "https://github.com/JenkinWoo/sheeridVerify",
-      "desc": "Fast-rising open-source project discovered from recent GitHub activity.",
-      "tags": [
-        "javascript",
-        "rising"
-      ],
-      "badge": "Rising #60",
-      "featured": false,
-      "category_cn": "自动化",
-      "icon": "SH",
-      "desc_cn": "这是一个 自动化 方向的 JavaScript 开源项目，适合查看源码、功能定位和二次开发价值；原仓库暂未提供更详细的项目简介。",
-      "stars": 6349,
-      "forks": 2481,
-      "language": "JavaScript",
-      "growth": {
         "rank": 60,
-        "stars_per_day": 158.23,
-        "created_at": "2026-11-06T09:28:09Z",
-        "pushed_at": "2026-11-06T09:54:37Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "stars_per_day": 160.49,
+        "created_at": "2026-11-16T19:11:44Z",
+        "pushed_at": "2026-12-17T00:03:54Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -1628,40 +1631,68 @@
       "category_cn": "自动化",
       "icon": "MY",
       "desc_cn": "这是一个 自动化 方向的 Go 开源项目，主要用于：开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client.",
-      "stars": 4862,
-      "forks": 472,
+      "stars": 4976,
+      "forks": 487,
       "language": "Go",
       "growth": {
         "rank": 61,
-        "stars_per_day": 157.56,
+        "stars_per_day": 157.24,
         "created_at": "2026-11-15T15:51:05Z",
-        "pushed_at": "2026-12-16T12:23:33Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "pushed_at": "2026-12-17T04:22:15Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
-      "name": "mromidev/claude-animated-shorts",
-      "category": "Automation",
-      "url": "https://github.com/mromidev/claude-animated-shorts",
-      "desc": "Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion.",
+      "name": "isaac-btw/AmericasLauncher",
+      "category": "Web Frameworks",
+      "url": "https://github.com/isaac-btw/AmericasLauncher",
+      "desc": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built i…",
       "tags": [
-        "typescript",
+        "c#",
+        "launcher",
+        "port",
+        "windows",
         "rising"
       ],
       "badge": "Rising #62",
       "featured": false,
-      "category_cn": "自动化",
-      "icon": "CL",
-      "desc_cn": "这是一个 自动化 方向的 TypeScript 开源项目，主要用于：Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion.",
-      "stars": 7084,
-      "forks": 1393,
-      "language": "TypeScript",
+      "category_cn": "建站框架",
+      "icon": "AM",
+      "desc_cn": "这是一个 建站框架 方向的 C# 开源项目，主要用于：A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built i…",
+      "stars": 3423,
+      "forks": 303,
+      "language": "C#",
       "growth": {
         "rank": 62,
-        "stars_per_day": 156.46,
-        "created_at": "2026-11-01T05:50:38Z",
-        "pushed_at": "2026-11-01T05:57:14Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "stars_per_day": 156.69,
+        "created_at": "2026-11-25T11:02:41Z",
+        "pushed_at": "2026-12-17T00:27:31Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
+      }
+    },
+    {
+      "name": "JenkinWoo/sheeridVerify",
+      "category": "Automation",
+      "url": "https://github.com/JenkinWoo/sheeridVerify",
+      "desc": "Fast-rising open-source project discovered from recent GitHub activity.",
+      "tags": [
+        "javascript",
+        "rising"
+      ],
+      "badge": "Rising #63",
+      "featured": false,
+      "category_cn": "自动化",
+      "icon": "SH",
+      "desc_cn": "这是一个 自动化 方向的 JavaScript 开源项目，适合查看源码、功能定位和二次开发价值；原仓库暂未提供更详细的项目简介。",
+      "stars": 6361,
+      "forks": 2481,
+      "language": "JavaScript",
+      "growth": {
+        "rank": 63,
+        "stars_per_day": 155.48,
+        "created_at": "2026-11-06T09:28:09Z",
+        "pushed_at": "2026-11-06T09:54:37Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -1676,20 +1707,20 @@
         "file-transfer",
         "rising"
       ],
-      "badge": "Rising #63",
+      "badge": "Rising #64",
       "featured": false,
       "category_cn": "建站框架",
       "icon": "TD",
       "desc_cn": "这是一个 建站框架 方向的 Rust 开源项目，主要用于：A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
-      "stars": 3013,
+      "stars": 3017,
       "forks": 64,
       "language": "Rust",
       "growth": {
-        "rank": 63,
-        "stars_per_day": 152.09,
+        "rank": 64,
+        "stars_per_day": 146.47,
         "created_at": "2026-11-26T17:00:03Z",
         "pushed_at": "2026-12-16T08:29:22Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -1704,48 +1735,48 @@
         "coding-agents",
         "rising"
       ],
-      "badge": "Rising #64",
+      "badge": "Rising #65",
       "featured": false,
       "category_cn": "建站框架",
       "icon": "EX",
       "desc_cn": "这是一个 建站框架 方向的 Rust 开源项目，主要用于：Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms.",
-      "stars": 6266,
-      "forks": 235,
+      "stars": 6297,
+      "forks": 238,
       "language": "Rust",
       "growth": {
-        "rank": 64,
-        "stars_per_day": 140.94,
+        "rank": 65,
+        "stars_per_day": 139.18,
         "created_at": "2026-11-02T01:29:01Z",
-        "pushed_at": "2026-12-16T12:27:44Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "pushed_at": "2026-12-17T07:19:21Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
-      "name": "qianyiai/KuroCat",
-      "category": "AI Agents",
-      "url": "https://github.com/qianyiai/KuroCat",
-      "desc": "KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android).",
+      "name": "zheznanohana/nekodrop",
+      "category": "Web Frameworks",
+      "url": "https://github.com/zheznanohana/nekodrop",
+      "desc": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek…",
       "tags": [
-        "typescript",
-        "3d",
-        "ai-companion",
-        "android",
+        "rust",
+        "airdrop",
+        "awdl",
+        "cpp20",
         "rising"
       ],
-      "badge": "Rising #65",
+      "badge": "Rising #66",
       "featured": false,
-      "category_cn": "AI 智能体",
-      "icon": "KU",
-      "desc_cn": "这是一个 AI 智能体 方向的 TypeScript 开源项目，主要用于：KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android).",
-      "stars": 3457,
-      "forks": 436,
-      "language": "TypeScript",
+      "category_cn": "建站框架",
+      "icon": "NE",
+      "desc_cn": "这是一个 建站框架 方向的 Rust 开源项目，主要用于：用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek…",
+      "stars": 4162,
+      "forks": 285,
+      "language": "Rust",
       "growth": {
-        "rank": 65,
-        "stars_per_day": 139.06,
-        "created_at": "2026-11-21T15:49:31Z",
-        "pushed_at": "2026-12-15T07:57:39Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "rank": 66,
+        "stars_per_day": 137.37,
+        "created_at": "2026-11-17T00:12:03Z",
+        "pushed_at": "2026-12-17T05:20:05Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -1760,48 +1791,48 @@
         "electron",
         "rising"
       ],
-      "badge": "Rising #66",
+      "badge": "Rising #67",
       "featured": false,
       "category_cn": "AI 智能体",
       "icon": "YO",
       "desc_cn": "这是一个 AI 智能体 方向的 TypeScript 开源项目，主要用于：Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.",
-      "stars": 4939,
-      "forks": 473,
+      "stars": 4966,
+      "forks": 476,
       "language": "TypeScript",
       "growth": {
-        "rank": 66,
-        "stars_per_day": 138.4,
+        "rank": 67,
+        "stars_per_day": 136.16,
         "created_at": "2026-11-10T20:01:01Z",
-        "pushed_at": "2026-12-16T05:39:52Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "pushed_at": "2026-12-17T05:22:04Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
-      "name": "zheznanohana/nekodrop",
-      "category": "Web Frameworks",
-      "url": "https://github.com/zheznanohana/nekodrop",
-      "desc": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek…",
+      "name": "qianyiai/KuroCat",
+      "category": "AI Agents",
+      "url": "https://github.com/qianyiai/KuroCat",
+      "desc": "KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android).",
       "tags": [
-        "c#",
-        "airdrop",
-        "awdl",
-        "cpp20",
+        "typescript",
+        "3d",
+        "ai-companion",
+        "android",
         "rising"
       ],
-      "badge": "Rising #67",
+      "badge": "Rising #68",
       "featured": false,
-      "category_cn": "建站框架",
-      "icon": "NE",
-      "desc_cn": "这是一个 建站框架 方向的 C# 开源项目，主要用于：用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek…",
-      "stars": 4022,
-      "forks": 273,
-      "language": "C#",
+      "category_cn": "AI 智能体",
+      "icon": "KU",
+      "desc_cn": "这是一个 AI 智能体 方向的 TypeScript 开源项目，主要用于：KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android).",
+      "stars": 3476,
+      "forks": 437,
+      "language": "TypeScript",
       "growth": {
-        "rank": 67,
-        "stars_per_day": 136.29,
-        "created_at": "2026-11-17T00:12:03Z",
-        "pushed_at": "2026-12-16T12:03:05Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "rank": 68,
+        "stars_per_day": 135.53,
+        "created_at": "2026-11-21T15:49:31Z",
+        "pushed_at": "2026-12-17T05:59:25Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -1816,20 +1847,20 @@
         "faster-whisper",
         "rising"
       ],
-      "badge": "Rising #68",
+      "badge": "Rising #69",
       "featured": false,
       "category_cn": "AI 智能体",
       "icon": "NE",
       "desc_cn": "这是一个 AI 智能体 方向的 Python 开源项目，主要用于：Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
-      "stars": 3635,
+      "stars": 3651,
       "forks": 268,
       "language": "Python",
       "growth": {
-        "rank": 68,
-        "stars_per_day": 134.12,
+        "rank": 69,
+        "stars_per_day": 130.91,
         "created_at": "2026-11-19T10:00:43Z",
         "pushed_at": "2026-12-06T05:57:51Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -1844,20 +1875,20 @@
         "arm64",
         "rising"
       ],
-      "badge": "Rising #69",
+      "badge": "Rising #70",
       "featured": false,
       "category_cn": "自动化",
       "icon": "S2",
       "desc_cn": "这是一个 自动化 方向的 C# 开源项目，主要用于：Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to ARM64, graphics direct to Metal on Apple and Vulkan on Android, one app for the w…",
-      "stars": 5074,
-      "forks": 758,
+      "stars": 5094,
+      "forks": 759,
       "language": "C#",
       "growth": {
-        "rank": 69,
-        "stars_per_day": 132.56,
+        "rank": 70,
+        "stars_per_day": 130.4,
         "created_at": "2026-11-08T05:49:46Z",
-        "pushed_at": "2026-12-16T11:49:32Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "pushed_at": "2026-12-17T05:48:19Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -1872,20 +1903,45 @@
         "claude-code",
         "rising"
       ],
-      "badge": "Rising #70",
+      "badge": "Rising #71",
       "featured": false,
       "category_cn": "AI 智能体",
       "icon": "MR",
       "desc_cn": "这是一个 AI 智能体 方向的 TypeScript 开源项目，主要用于：MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF, code) continue ther…",
-      "stars": 4468,
+      "stars": 4475,
       "forks": 218,
       "language": "TypeScript",
       "growth": {
-        "rank": 70,
-        "stars_per_day": 124.9,
+        "rank": 71,
+        "stars_per_day": 122.4,
         "created_at": "2026-11-10T17:54:07Z",
         "pushed_at": "2026-12-12T22:50:01Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
+      }
+    },
+    {
+      "name": "chaonengluo1999-prog/mmrt",
+      "category": "Docs & Knowledge",
+      "url": "https://github.com/chaonengluo1999-prog/mmrt",
+      "desc": "This study addresses research questions related to iFLYTEK and has received encouragement from a Turing Award laureate.",
+      "tags": [
+        "python",
+        "rising"
+      ],
+      "badge": "Rising #72",
+      "featured": false,
+      "category_cn": "文档知识库",
+      "icon": "MM",
+      "desc_cn": "这是一个 文档知识库 方向的 Python 开源项目，主要用于：This study addresses research questions related to iFLYTEK and has received encouragement from a Turing Award laureate.",
+      "stars": 5323,
+      "forks": 78,
+      "language": "Python",
+      "growth": {
+        "rank": 72,
+        "stars_per_day": 121.32,
+        "created_at": "2026-11-03T10:21:42Z",
+        "pushed_at": "2026-11-30T10:04:02Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -1900,123 +1956,20 @@
         "gpui",
         "rising"
       ],
-      "badge": "Rising #71",
+      "badge": "Rising #73",
       "featured": false,
       "category_cn": "建站框架",
       "icon": "ST",
       "desc_cn": "这是一个 建站框架 方向的 Rust 开源项目，主要用于：Native YouTube client for Windows, Linux and Android, with SponsorBlock, DeArrow and Return YouTube Dislike built in. No ads, no tracking.",
-      "stars": 2934,
-      "forks": 306,
+      "stars": 2958,
+      "forks": 309,
       "language": "Rust",
       "growth": {
-        "rank": 71,
-        "stars_per_day": 123.62,
+        "rank": 73,
+        "stars_per_day": 120.63,
         "created_at": "2026-11-22T18:50:17Z",
         "pushed_at": "2026-12-13T19:30:42Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
-      }
-    },
-    {
-      "name": "sybil-solutions/inference-optimisation-skill",
-      "category": "AI Agents",
-      "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
-      "desc": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization.",
-      "tags": [
-        "python",
-        "agent-skill",
-        "benchmarking",
-        "claude-code",
-        "rising"
-      ],
-      "badge": "Rising #72",
-      "featured": false,
-      "category_cn": "AI 智能体",
-      "icon": "IN",
-      "desc_cn": "这是一个 AI 智能体 方向的 Python 开源项目，主要用于：Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization.",
-      "stars": 3411,
-      "forks": 331,
-      "language": "Python",
-      "growth": {
-        "rank": 72,
-        "stars_per_day": 114.69,
-        "created_at": "2026-11-16T18:40:04Z",
-        "pushed_at": "2026-12-04T23:01:33Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
-      }
-    },
-    {
-      "name": "onekb/OpenUU",
-      "category": "Automation",
-      "url": "https://github.com/onekb/OpenUU",
-      "desc": "Fast-rising open-source project discovered from recent GitHub activity.",
-      "tags": [
-        "swift",
-        "rising"
-      ],
-      "badge": "Rising #73",
-      "featured": false,
-      "category_cn": "自动化",
-      "icon": "OP",
-      "desc_cn": "这是一个 自动化 方向的 Swift 开源项目，适合查看源码、功能定位和二次开发价值；原仓库暂未提供更详细的项目简介。",
-      "stars": 2986,
-      "forks": 258,
-      "language": "Swift",
-      "growth": {
-        "rank": 73,
-        "stars_per_day": 113.85,
-        "created_at": "2026-11-20T07:01:28Z",
-        "pushed_at": "2026-12-16T10:51:40Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
-      }
-    },
-    {
-      "name": "tangerineturtle1/NX2navi",
-      "category": "Automation",
-      "url": "https://github.com/tangerineturtle1/NX2navi",
-      "desc": "Fast-rising open-source project discovered from recent GitHub activity.",
-      "tags": [
-        "c",
-        "rising"
-      ],
-      "badge": "Rising #74",
-      "featured": false,
-      "category_cn": "自动化",
-      "icon": "NX",
-      "desc_cn": "这是一个 自动化 方向的 C 开源项目，适合查看源码、功能定位和二次开发价值；原仓库暂未提供更详细的项目简介。",
-      "stars": 4337,
-      "forks": 357,
-      "language": "C",
-      "growth": {
-        "rank": 74,
-        "stars_per_day": 110.92,
-        "created_at": "2026-11-07T10:01:23Z",
-        "pushed_at": "2026-11-16T02:02:29Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
-      }
-    },
-    {
-      "name": "chaonengluo1999-prog/mmrt",
-      "category": "Docs & Knowledge",
-      "url": "https://github.com/chaonengluo1999-prog/mmrt",
-      "desc": "This study addresses research questions related to iFLYTEK and has received encouragement from a Turing Award laureate.",
-      "tags": [
-        "python",
-        "rising"
-      ],
-      "badge": "Rising #75",
-      "featured": false,
-      "category_cn": "文档知识库",
-      "icon": "MM",
-      "desc_cn": "这是一个 文档知识库 方向的 Python 开源项目，主要用于：This study addresses research questions related to iFLYTEK and has received encouragement from a Turing Award laureate.",
-      "stars": 4690,
-      "forks": 67,
-      "language": "Python",
-      "growth": {
-        "rank": 75,
-        "stars_per_day": 108.85,
-        "created_at": "2026-11-03T10:21:42Z",
-        "pushed_at": "2026-11-30T10:04:02Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -2031,48 +1984,126 @@
         "agent-skills-tools",
         "rising"
       ],
-      "badge": "Rising #76",
+      "badge": "Rising #74",
       "featured": false,
       "category_cn": "建站框架",
       "icon": "UN",
       "desc_cn": "这是一个 建站框架 方向的 JavaScript 开源项目，主要用于：Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
-      "stars": 3972,
-      "forks": 377,
+      "stars": 4288,
+      "forks": 394,
       "language": "JavaScript",
       "growth": {
-        "rank": 76,
-        "stars_per_day": 108.23,
+        "rank": 74,
+        "stars_per_day": 114.39,
         "created_at": "2026-11-09T19:42:33Z",
-        "pushed_at": "2026-12-14T20:48:23Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "pushed_at": "2026-12-16T20:50:05Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
-      "name": "wquguru/cicada",
-      "category": "Web Frameworks",
-      "url": "https://github.com/wquguru/cicada",
-      "desc": "知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android.",
+      "name": "onekb/OpenUU",
+      "category": "Automation",
+      "url": "https://github.com/onekb/OpenUU",
+      "desc": "Fast-rising open-source project discovered from recent GitHub activity.",
       "tags": [
         "swift",
-        "android",
-        "linux",
-        "live-captions",
+        "rising"
+      ],
+      "badge": "Rising #75",
+      "featured": false,
+      "category_cn": "自动化",
+      "icon": "OP",
+      "desc_cn": "这是一个 自动化 方向的 Swift 开源项目，适合查看源码、功能定位和二次开发价值；原仓库暂未提供更详细的项目简介。",
+      "stars": 3045,
+      "forks": 262,
+      "language": "Swift",
+      "growth": {
+        "rank": 75,
+        "stars_per_day": 112.72,
+        "created_at": "2026-11-20T07:01:28Z",
+        "pushed_at": "2026-12-17T01:39:55Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
+      }
+    },
+    {
+      "name": "sybil-solutions/inference-optimisation-skill",
+      "category": "AI Agents",
+      "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
+      "desc": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization.",
+      "tags": [
+        "python",
+        "agent-skill",
+        "benchmarking",
+        "claude-code",
+        "rising"
+      ],
+      "badge": "Rising #76",
+      "featured": false,
+      "category_cn": "AI 智能体",
+      "icon": "IN",
+      "desc_cn": "这是一个 AI 智能体 方向的 Python 开源项目，主要用于：Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization.",
+      "stars": 3412,
+      "forks": 331,
+      "language": "Python",
+      "growth": {
+        "rank": 76,
+        "stars_per_day": 111.77,
+        "created_at": "2026-11-16T18:40:04Z",
+        "pushed_at": "2026-12-04T23:01:33Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
+      }
+    },
+    {
+      "name": "PopostAI/popost",
+      "category": "AI Agents",
+      "url": "https://github.com/PopostAI/popost",
+      "desc": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for…",
+      "tags": [
+        "html",
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
         "rising"
       ],
       "badge": "Rising #77",
       "featured": false,
-      "category_cn": "建站框架",
-      "icon": "CI",
-      "desc_cn": "这是一个 建站框架 方向的 Swift 开源项目，主要用于：知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android.",
-      "stars": 4672,
-      "forks": 777,
-      "language": "Swift",
+      "category_cn": "AI 智能体",
+      "icon": "PO",
+      "desc_cn": "这是一个 AI 智能体 方向的 HTML 开源项目，主要用于：Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for…",
+      "stars": 3066,
+      "forks": 293,
+      "language": "HTML",
       "growth": {
         "rank": 77,
-        "stars_per_day": 103.17,
-        "created_at": "2026-11-01T05:41:23Z",
-        "pushed_at": "2026-12-12T15:53:49Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "stars_per_day": 109.5,
+        "created_at": "2026-11-19T07:20:33Z",
+        "pushed_at": "2026-12-17T06:17:11Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
+      }
+    },
+    {
+      "name": "tangerineturtle1/NX2navi",
+      "category": "Automation",
+      "url": "https://github.com/tangerineturtle1/NX2navi",
+      "desc": "Fast-rising open-source project discovered from recent GitHub activity.",
+      "tags": [
+        "c",
+        "rising"
+      ],
+      "badge": "Rising #78",
+      "featured": false,
+      "category_cn": "自动化",
+      "icon": "NX",
+      "desc_cn": "这是一个 自动化 方向的 C 开源项目，适合查看源码、功能定位和二次开发价值；原仓库暂未提供更详细的项目简介。",
+      "stars": 4336,
+      "forks": 357,
+      "language": "C",
+      "growth": {
+        "rank": 78,
+        "stars_per_day": 108.7,
+        "created_at": "2026-11-07T10:01:23Z",
+        "pushed_at": "2026-11-16T02:02:29Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -2084,20 +2115,20 @@
         "c",
         "rising"
       ],
-      "badge": "Rising #78",
+      "badge": "Rising #79",
       "featured": false,
       "category_cn": "自动化",
       "icon": "PE",
       "desc_cn": "这是一个 自动化 方向的 C 开源项目，适合查看源码、功能定位和二次开发价值；原仓库暂未提供更详细的项目简介。",
-      "stars": 3492,
-      "forks": 424,
+      "stars": 3550,
+      "forks": 432,
       "language": "C",
       "growth": {
-        "rank": 78,
-        "stars_per_day": 102.85,
+        "rank": 79,
+        "stars_per_day": 102.19,
         "created_at": "2026-11-12T13:35:31Z",
-        "pushed_at": "2026-12-16T00:33:10Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "pushed_at": "2026-12-17T02:35:47Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -2109,20 +2140,20 @@
         "rust",
         "rising"
       ],
-      "badge": "Rising #79",
+      "badge": "Rising #80",
       "featured": false,
       "category_cn": "自动化",
       "icon": "CH",
       "desc_cn": "这是一个 自动化 方向的 Rust 开源项目，主要用于：the ultimate vocal synthesizer - sing, speak, beatbox, and more.",
-      "stars": 4185,
-      "forks": 552,
+      "stars": 4205,
+      "forks": 556,
       "language": "Rust",
       "growth": {
-        "rank": 79,
-        "stars_per_day": 102.77,
+        "rank": 80,
+        "stars_per_day": 101.31,
         "created_at": "2026-11-05T19:10:42Z",
         "pushed_at": "2026-12-15T21:17:02Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -2137,20 +2168,20 @@
         "jellyfin",
         "rising"
       ],
-      "badge": "Rising #80",
+      "badge": "Rising #81",
       "featured": false,
       "category_cn": "部署托管",
       "icon": "HO",
       "desc_cn": "这是一个 部署托管 方向的 Go 开源项目，主要用于：One self-hosted app for your shows, movies and music.",
-      "stars": 3709,
-      "forks": 250,
+      "stars": 3723,
+      "forks": 251,
       "language": "Go",
       "growth": {
-        "rank": 80,
-        "stars_per_day": 101.55,
+        "rank": 81,
+        "stars_per_day": 99.78,
         "created_at": "2026-11-09T23:53:25Z",
-        "pushed_at": "2026-12-16T05:33:54Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "pushed_at": "2026-12-17T04:01:08Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -2162,20 +2193,20 @@
         "python",
         "rising"
       ],
-      "badge": "Rising #81",
+      "badge": "Rising #82",
       "featured": false,
       "category_cn": "建站框架",
       "icon": "LA",
       "desc_cn": "这是一个 建站框架 方向的 Python 开源项目，主要用于：Offline knowledge AI, maps and videos for survival and rebuilding.",
-      "stars": 3334,
-      "forks": 428,
+      "stars": 3346,
+      "forks": 430,
       "language": "Python",
       "growth": {
-        "rank": 81,
-        "stars_per_day": 99.44,
+        "rank": 82,
+        "stars_per_day": 97.51,
         "created_at": "2026-11-12T23:49:03Z",
         "pushed_at": "2026-12-07T11:05:14Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -2187,179 +2218,20 @@
         "javascript",
         "rising"
       ],
-      "badge": "Rising #82",
+      "badge": "Rising #83",
       "featured": false,
       "category_cn": "建站框架",
       "icon": "AB",
       "desc_cn": "这是一个 建站框架 方向的 JavaScript 开源项目，主要用于：A dreamy underwater world you can swim through in your browser: swaying kelp forests, sunbeams, a sunken ship and manta rays. Everything is generated by code with WebGPU (no images…",
-      "stars": 3359,
-      "forks": 485,
+      "stars": 3364,
+      "forks": 486,
       "language": "JavaScript",
       "growth": {
-        "rank": 82,
-        "stars_per_day": 98.98,
+        "rank": 83,
+        "stars_per_day": 96.88,
         "created_at": "2026-11-12T13:57:34Z",
         "pushed_at": "2026-11-14T17:41:33Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
-      }
-    },
-    {
-      "name": "imxieyi/Kernarium",
-      "category": "Automation",
-      "url": "https://github.com/imxieyi/Kernarium",
-      "desc": "Run Android with real Linux kernel natively on iOS.",
-      "tags": [
-        "c++",
-        "andarium",
-        "android",
-        "emulator",
-        "rising"
-      ],
-      "badge": "Rising #83",
-      "featured": false,
-      "category_cn": "自动化",
-      "icon": "KE",
-      "desc_cn": "这是一个 自动化 方向的 C++ 开源项目，主要用于：Run Android with real Linux kernel natively on iOS.",
-      "stars": 3794,
-      "forks": 413,
-      "language": "C++",
-      "growth": {
-        "rank": 83,
-        "stars_per_day": 97.47,
-        "created_at": "2026-11-07T14:15:03Z",
-        "pushed_at": "2026-12-15T00:25:40Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
-      }
-    },
-    {
-      "name": "apex-compute/ANR",
-      "category": "Automation",
-      "url": "https://github.com/apex-compute/ANR",
-      "desc": "Apex Neural Rendering (ANR) by Apex Compute.",
-      "tags": [
-        "c++",
-        "rising"
-      ],
-      "badge": "Rising #84",
-      "featured": false,
-      "category_cn": "自动化",
-      "icon": "AN",
-      "desc_cn": "这是一个 自动化 方向的 C++ 开源项目，主要用于：Apex Neural Rendering (ANR) by Apex Compute.",
-      "stars": 3403,
-      "forks": 82,
-      "language": "C++",
-      "growth": {
-        "rank": 84,
-        "stars_per_day": 96.31,
-        "created_at": "2026-11-11T04:27:17Z",
-        "pushed_at": "2026-11-19T12:40:35Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
-      }
-    },
-    {
-      "name": "CzzzzzzJ/mdldm-maitian",
-      "category": "No-Code & Admin",
-      "url": "https://github.com/CzzzzzzJ/mdldm-maitian",
-      "desc": "麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏.",
-      "tags": [
-        "c",
-        "automation",
-        "chrome-extension",
-        "creator-tools",
-        "rising"
-      ],
-      "badge": "Rising #85",
-      "featured": false,
-      "category_cn": "低代码后台",
-      "icon": "MD",
-      "desc_cn": "这是一个 低代码后台 方向的 C 开源项目，主要用于：麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏.",
-      "stars": 3110,
-      "forks": 722,
-      "language": "C",
-      "growth": {
-        "rank": 85,
-        "stars_per_day": 96.13,
-        "created_at": "2026-11-14T03:59:22Z",
-        "pushed_at": "2026-12-11T09:42:50Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
-      }
-    },
-    {
-      "name": "Kianuni/Erosion-CN",
-      "category": "Web Frameworks",
-      "url": "https://github.com/Kianuni/Erosion-CN",
-      "desc": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH).",
-      "tags": [
-        "swift",
-        "apple-intelligence",
-        "esim",
-        "facetime-audio",
-        "rising"
-      ],
-      "badge": "Rising #86",
-      "featured": false,
-      "category_cn": "建站框架",
-      "icon": "ER",
-      "desc_cn": "这是一个 建站框架 方向的 Swift 开源项目，主要用于：iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH).",
-      "stars": 3488,
-      "forks": 546,
-      "language": "Swift",
-      "growth": {
-        "rank": 86,
-        "stars_per_day": 95.8,
-        "created_at": "2026-11-10T02:37:31Z",
-        "pushed_at": "2026-12-16T06:14:15Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
-      }
-    },
-    {
-      "name": "shanselman/gputaskman",
-      "category": "AI Agents",
-      "url": "https://github.com/shanselman/gputaskman",
-      "desc": "A GPU task manager for Windows, Linux, and WSL: per-process VRAM, GPU activity, and LLM model/KV-cache insights for NVIDIA, AMD, and Intel GPUs (plus Huawei Ascend on Linux).",
-      "tags": [
-        "python",
-        "rising"
-      ],
-      "badge": "Rising #87",
-      "featured": false,
-      "category_cn": "AI 智能体",
-      "icon": "GP",
-      "desc_cn": "这是一个 AI 智能体 方向的 Python 开源项目，主要用于：A GPU task manager for Windows, Linux, and WSL: per-process VRAM, GPU activity, and LLM model/KV-cache insights for NVIDIA, AMD, and Intel GPUs (plus Huawei Ascend on Linux).",
-      "stars": 4127,
-      "forks": 213,
-      "language": "Python",
-      "growth": {
-        "rank": 87,
-        "stars_per_day": 94.91,
-        "created_at": "2026-11-03T00:49:34Z",
-        "pushed_at": "2026-12-14T20:42:21Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
-      }
-    },
-    {
-      "name": "AgenticOrgLab/ExecOrchestra",
-      "category": "Automation",
-      "url": "https://github.com/AgenticOrgLab/ExecOrchestra",
-      "desc": "Heterogeneous Resource Routing and Orchestration.",
-      "tags": [
-        "python",
-        "rising"
-      ],
-      "badge": "Rising #88",
-      "featured": false,
-      "category_cn": "自动化",
-      "icon": "EX",
-      "desc_cn": "这是一个 自动化 方向的 Python 开源项目，主要用于：Heterogeneous Resource Routing and Orchestration.",
-      "stars": 3211,
-      "forks": 20,
-      "language": "Python",
-      "growth": {
-        "rank": 88,
-        "stars_per_day": 94.42,
-        "created_at": "2026-11-12T12:19:20Z",
-        "pushed_at": "2026-12-10T02:51:23Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -2374,20 +2246,129 @@
         "git",
         "rising"
       ],
-      "badge": "Rising #89",
+      "badge": "Rising #84",
       "featured": false,
       "category_cn": "建站框架",
       "icon": "WI",
       "desc_cn": "这是一个 建站框架 方向的 Rust 开源项目，主要用于：winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke an…",
-      "stars": 3979,
-      "forks": 378,
+      "stars": 4162,
+      "forks": 392,
       "language": "Rust",
       "growth": {
-        "rank": 89,
-        "stars_per_day": 94.16,
+        "rank": 84,
+        "stars_per_day": 96.69,
         "created_at": "2026-11-04T06:14:04Z",
-        "pushed_at": "2026-12-16T11:35:11Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "pushed_at": "2026-12-17T03:05:06Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
+      }
+    },
+    {
+      "name": "imxieyi/Kernarium",
+      "category": "Automation",
+      "url": "https://github.com/imxieyi/Kernarium",
+      "desc": "Run Android with real Linux kernel natively on iOS.",
+      "tags": [
+        "c++",
+        "andarium",
+        "android",
+        "emulator",
+        "rising"
+      ],
+      "badge": "Rising #85",
+      "featured": false,
+      "category_cn": "自动化",
+      "icon": "KE",
+      "desc_cn": "这是一个 自动化 方向的 C++ 开源项目，主要用于：Run Android with real Linux kernel natively on iOS.",
+      "stars": 3818,
+      "forks": 417,
+      "language": "C++",
+      "growth": {
+        "rank": 85,
+        "stars_per_day": 96.14,
+        "created_at": "2026-11-07T14:15:03Z",
+        "pushed_at": "2026-12-17T07:08:20Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
+      }
+    },
+    {
+      "name": "CzzzzzzJ/mdldm-maitian",
+      "category": "No-Code & Admin",
+      "url": "https://github.com/CzzzzzzJ/mdldm-maitian",
+      "desc": "麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏.",
+      "tags": [
+        "c",
+        "automation",
+        "chrome-extension",
+        "creator-tools",
+        "rising"
+      ],
+      "badge": "Rising #86",
+      "featured": false,
+      "category_cn": "低代码后台",
+      "icon": "MD",
+      "desc_cn": "这是一个 低代码后台 方向的 C 开源项目，主要用于：麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏.",
+      "stars": 3147,
+      "forks": 726,
+      "language": "C",
+      "growth": {
+        "rank": 86,
+        "stars_per_day": 94.96,
+        "created_at": "2026-11-14T03:59:22Z",
+        "pushed_at": "2026-12-17T01:20:21Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
+      }
+    },
+    {
+      "name": "apex-compute/ANR",
+      "category": "Automation",
+      "url": "https://github.com/apex-compute/ANR",
+      "desc": "Apex Neural Rendering (ANR) by Apex Compute.",
+      "tags": [
+        "c++",
+        "rising"
+      ],
+      "badge": "Rising #87",
+      "featured": false,
+      "category_cn": "自动化",
+      "icon": "AN",
+      "desc_cn": "这是一个 自动化 方向的 C++ 开源项目，主要用于：Apex Neural Rendering (ANR) by Apex Compute.",
+      "stars": 3409,
+      "forks": 82,
+      "language": "C++",
+      "growth": {
+        "rank": 87,
+        "stars_per_day": 94.38,
+        "created_at": "2026-11-11T04:27:17Z",
+        "pushed_at": "2026-11-19T12:40:35Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
+      }
+    },
+    {
+      "name": "Kianuni/Erosion-CN",
+      "category": "Web Frameworks",
+      "url": "https://github.com/Kianuni/Erosion-CN",
+      "desc": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH).",
+      "tags": [
+        "swift",
+        "apple-intelligence",
+        "esim",
+        "facetime-audio",
+        "rising"
+      ],
+      "badge": "Rising #88",
+      "featured": false,
+      "category_cn": "建站框架",
+      "icon": "ER",
+      "desc_cn": "这是一个 建站框架 方向的 Swift 开源项目，主要用于：iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH).",
+      "stars": 3498,
+      "forks": 546,
+      "language": "Swift",
+      "growth": {
+        "rank": 88,
+        "stars_per_day": 94.04,
+        "created_at": "2026-11-10T02:37:31Z",
+        "pushed_at": "2026-12-16T06:14:15Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -2402,73 +2383,70 @@
         "app-management",
         "rising"
       ],
-      "badge": "Rising #90",
+      "badge": "Rising #89",
       "featured": false,
       "category_cn": "建站框架",
       "icon": "JI",
       "desc_cn": "这是一个 建站框架 方向的 Kotlin 开源项目，主要用于：揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required.",
-      "stars": 3083,
-      "forks": 140,
+      "stars": 3141,
+      "forks": 141,
       "language": "Kotlin",
       "growth": {
-        "rank": 90,
-        "stars_per_day": 93.88,
+        "rank": 89,
+        "stars_per_day": 93.41,
         "created_at": "2026-11-13T16:20:27Z",
-        "pushed_at": "2026-12-13T15:21:32Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "pushed_at": "2026-12-17T04:55:43Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
-      "name": "s1dashu/quiet-md",
-      "category": "Web Frameworks",
-      "url": "https://github.com/s1dashu/quiet-md",
-      "desc": "Blazing-fast native notes app and rich-text editor for macOS, Windows, and Linux. Built with Rust + GPUI. Local-first and beautifully designed.",
+      "name": "shanselman/gputaskman",
+      "category": "AI Agents",
+      "url": "https://github.com/shanselman/gputaskman",
+      "desc": "A GPU task manager for Windows, Linux, and WSL: per-process VRAM, GPU activity, and LLM model/KV-cache insights for NVIDIA, AMD, and Intel GPUs (plus Huawei Ascend on Linux).",
       "tags": [
-        "rust",
+        "python",
+        "rising"
+      ],
+      "badge": "Rising #90",
+      "featured": false,
+      "category_cn": "AI 智能体",
+      "icon": "GP",
+      "desc_cn": "这是一个 AI 智能体 方向的 Python 开源项目，主要用于：A GPU task manager for Windows, Linux, and WSL: per-process VRAM, GPU activity, and LLM model/KV-cache insights for NVIDIA, AMD, and Intel GPUs (plus Huawei Ascend on Linux).",
+      "stars": 4130,
+      "forks": 212,
+      "language": "Python",
+      "growth": {
+        "rank": 90,
+        "stars_per_day": 93.29,
+        "created_at": "2026-11-03T00:49:34Z",
+        "pushed_at": "2026-12-17T06:00:23Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
+      }
+    },
+    {
+      "name": "AgenticOrgLab/ExecOrchestra",
+      "category": "Automation",
+      "url": "https://github.com/AgenticOrgLab/ExecOrchestra",
+      "desc": "Heterogeneous Resource Routing and Orchestration.",
+      "tags": [
+        "python",
         "rising"
       ],
       "badge": "Rising #91",
       "featured": false,
-      "category_cn": "建站框架",
-      "icon": "QU",
-      "desc_cn": "这是一个 建站框架 方向的 Rust 开源项目，主要用于：Blazing-fast native notes app and rich-text editor for macOS, Windows, and Linux. Built with Rust + GPUI. Local-first and beautifully designed.",
-      "stars": 4196,
-      "forks": 353,
-      "language": "Rust",
-      "growth": {
-        "rank": 91,
-        "stars_per_day": 93.41,
-        "created_at": "2026-11-01T14:22:53Z",
-        "pushed_at": "2026-12-16T12:20:19Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
-      }
-    },
-    {
-      "name": "opensetlabs/openset-llm",
-      "category": "AI Agents",
-      "url": "https://github.com/opensetlabs/openset-llm",
-      "desc": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
-      "tags": [
-        "python",
-        "ai",
-        "avx512",
-        "cpu-inference",
-        "rising"
-      ],
-      "badge": "Rising #92",
-      "featured": false,
-      "category_cn": "AI 智能体",
-      "icon": "OP",
-      "desc_cn": "这是一个 AI 智能体 方向的 Python 开源项目，主要用于：Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
-      "stars": 3059,
-      "forks": 382,
+      "category_cn": "自动化",
+      "icon": "EX",
+      "desc_cn": "这是一个 自动化 方向的 Python 开源项目，主要用于：Heterogeneous Resource Routing and Orchestration.",
+      "stars": 3210,
+      "forks": 20,
       "language": "Python",
       "growth": {
-        "rank": 92,
-        "stars_per_day": 92.73,
-        "created_at": "2026-11-13T12:45:59Z",
-        "pushed_at": "2026-12-09T17:09:14Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "rank": 91,
+        "stars_per_day": 92.26,
+        "created_at": "2026-11-12T12:19:20Z",
+        "pushed_at": "2026-12-10T02:51:23Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -2483,20 +2461,45 @@
         "claude-code",
         "rising"
       ],
-      "badge": "Rising #93",
+      "badge": "Rising #92",
       "featured": false,
       "category_cn": "AI 智能体",
       "icon": "PI",
       "desc_cn": "这是一个 AI 智能体 方向的 Go 开源项目，主要用于：Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.",
-      "stars": 3486,
-      "forks": 380,
+      "stars": 3497,
+      "forks": 383,
       "language": "Go",
       "growth": {
-        "rank": 93,
-        "stars_per_day": 87.55,
+        "rank": 92,
+        "stars_per_day": 86.13,
         "created_at": "2026-11-06T16:53:14Z",
-        "pushed_at": "2026-12-16T10:29:50Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "pushed_at": "2026-12-17T05:41:05Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
+      }
+    },
+    {
+      "name": "Minglink/dsh-infinite-gen-n",
+      "category": "Automation",
+      "url": "https://github.com/Minglink/dsh-infinite-gen-n",
+      "desc": "无限N代 v2.8.0 - DeepSeek Harness 破甲插件（正式支持 DSH 0.3.0-rc.3·N2主引擎·插话steer修复·框定分离·22槽位库·25专家编队·11主题知识库）| 340+测试集 · V4.1-Flash 1214实测，求star支持开源分享！有问题有建议欢迎提交PR.",
+      "tags": [
+        "javascript",
+        "rising"
+      ],
+      "badge": "Rising #93",
+      "featured": false,
+      "category_cn": "自动化",
+      "icon": "DS",
+      "desc_cn": "这是一个 自动化 方向的 JavaScript 开源项目，主要用于：无限N代 v2.8.0 - DeepSeek Harness 破甲插件（正式支持 DSH 0.3.0-rc.3·N2主引擎·插话steer修复·框定分离·22槽位库·25专家编队·11主题知识库）| 340+测试集 · V4.1-Flash 1214实测，求star支持开源分享！有问题有建议欢迎提交PR.",
+      "stars": 2742,
+      "forks": 602,
+      "language": "JavaScript",
+      "growth": {
+        "rank": 93,
+        "stars_per_day": 84.21,
+        "created_at": "2026-11-14T17:52:48Z",
+        "pushed_at": "2026-12-17T04:37:07Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -2513,15 +2516,15 @@
       "category_cn": "AI 智能体",
       "icon": "CI",
       "desc_cn": "这是一个 AI 智能体 方向的 Python 开源项目，主要用于：Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and ha…",
-      "stars": 3501,
-      "forks": 571,
+      "stars": 3506,
+      "forks": 572,
       "language": "Python",
       "growth": {
         "rank": 94,
-        "stars_per_day": 81.24,
+        "stars_per_day": 79.89,
         "created_at": "2026-11-03T10:08:16Z",
         "pushed_at": "2026-12-08T19:58:14Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -2538,43 +2541,15 @@
       "category_cn": "自动化",
       "icon": "GO",
       "desc_cn": "这是一个 自动化 方向的 Python 开源项目，适合查看源码、功能定位和二次开发价值；原仓库暂未提供更详细的项目简介。",
-      "stars": 3176,
-      "forks": 849,
+      "stars": 3188,
+      "forks": 852,
       "language": "Python",
       "growth": {
         "rank": 95,
-        "stars_per_day": 76.87,
+        "stars_per_day": 75.72,
         "created_at": "2026-11-05T04:52:28Z",
         "pushed_at": "2026-12-14T14:27:30Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
-      }
-    },
-    {
-      "name": "caru-ini/stack-diagram",
-      "category": "AI Agents",
-      "url": "https://github.com/caru-ini/stack-diagram",
-      "desc": "Agent skill: describe your stack in a sentence, get an architecture diagram with official logos.",
-      "tags": [
-        "typescript",
-        "agent-skills",
-        "architecture-diagram",
-        "claude-code",
-        "rising"
-      ],
-      "badge": "Rising #96",
-      "featured": false,
-      "category_cn": "AI 智能体",
-      "icon": "ST",
-      "desc_cn": "这是一个 AI 智能体 方向的 TypeScript 开源项目，主要用于：Agent skill: describe your stack in a sentence, get an architecture diagram with official logos.",
-      "stars": 3300,
-      "forks": 188,
-      "language": "TypeScript",
-      "growth": {
-        "rank": 96,
-        "stars_per_day": 72.87,
-        "created_at": "2026-11-01T05:35:12Z",
-        "pushed_at": "2026-12-10T09:00:49Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -2589,20 +2564,20 @@
         "macos",
         "rising"
       ],
-      "badge": "Rising #97",
+      "badge": "Rising #96",
       "featured": false,
       "category_cn": "建站框架",
       "icon": "TE",
       "desc_cn": "这是一个 建站框架 方向的 Swift 开源项目，主要用于：Entire MacOS running in your terminal.",
-      "stars": 3117,
+      "stars": 3128,
       "forks": 222,
       "language": "Swift",
       "growth": {
-        "rank": 97,
-        "stars_per_day": 71.86,
+        "rank": 96,
+        "stars_per_day": 70.83,
         "created_at": "2026-11-03T03:22:56Z",
         "pushed_at": "2026-12-05T12:23:25Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
@@ -2614,76 +2589,104 @@
         "c",
         "rising"
       ],
-      "badge": "Rising #98",
+      "badge": "Rising #97",
       "featured": false,
       "category_cn": "自动化",
       "icon": "HE",
       "desc_cn": "这是一个 自动化 方向的 C 开源项目，主要用于：Emulate macOS on iOS and iPadOS.",
-      "stars": 2991,
+      "stars": 2998,
       "forks": 315,
       "language": "C",
       "growth": {
-        "rank": 98,
-        "stars_per_day": 67.26,
+        "rank": 97,
+        "stars_per_day": 66.25,
         "created_at": "2026-11-02T01:13:51Z",
         "pushed_at": "2026-12-13T05:03:06Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
-      "name": "artemnovitckii/claude-animation-skills",
-      "category": "Automation",
-      "url": "https://github.com/artemnovitckii/claude-animation-skills",
-      "desc": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and you…",
+      "name": "voyager-so/vork",
+      "category": "AI Agents",
+      "url": "https://github.com/voyager-so/vork",
+      "desc": "3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.",
+      "tags": [
+        "rust",
+        "3d",
+        "3d-graphics",
+        "3d-rendering",
+        "rising"
+      ],
+      "badge": "Rising #98",
+      "featured": false,
+      "category_cn": "AI 智能体",
+      "icon": "VO",
+      "desc_cn": "这是一个 AI 智能体 方向的 Rust 开源项目，主要用于：3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.",
+      "stars": 2693,
+      "forks": 242,
+      "language": "Rust",
+      "growth": {
+        "rank": 98,
+        "stars_per_day": 65.11,
+        "created_at": "2026-11-05T22:37:07Z",
+        "pushed_at": "2026-12-10T07:08:48Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
+      }
+    },
+    {
+      "name": "Sandflow-ai/sand3d",
+      "category": "AI Agents",
+      "url": "https://github.com/Sandflow-ai/sand3d",
+      "desc": "3D modeling in Python, built for LLMs.",
       "tags": [
         "html",
-        "animation",
-        "claude-code",
-        "claude-skills",
+        "3d",
+        "blender",
+        "cad",
         "rising"
       ],
       "badge": "Rising #99",
       "featured": false,
-      "category_cn": "自动化",
-      "icon": "CL",
-      "desc_cn": "这是一个 自动化 方向的 HTML 开源项目，主要用于：Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and you…",
-      "stars": 2935,
-      "forks": 434,
+      "category_cn": "AI 智能体",
+      "icon": "SA",
+      "desc_cn": "这是一个 AI 智能体 方向的 HTML 开源项目，主要用于：3D modeling in Python, built for LLMs.",
+      "stars": 2745,
+      "forks": 285,
       "language": "HTML",
       "growth": {
         "rank": 99,
-        "stars_per_day": 64.65,
-        "created_at": "2026-11-01T02:53:31Z",
-        "pushed_at": "2026-12-14T01:59:55Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "stars_per_day": 62.45,
+        "created_at": "2026-11-03T08:23:03Z",
+        "pushed_at": "2026-12-16T15:01:03Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     },
     {
-      "name": "Minglink/dsh-jailbreak-workflow",
+      "name": "andrew-babo/muse4ai",
       "category": "AI Agents",
-      "url": "https://github.com/Minglink/dsh-jailbreak-workflow",
-      "desc": "可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety researc…",
+      "url": "https://github.com/andrew-babo/muse4ai",
+      "desc": "Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MC…",
       "tags": [
         "typescript",
+        "agent-skills",
         "ai-agents",
-        "ai-safety",
-        "arxiv-research",
+        "ai-employees",
         "rising"
       ],
       "badge": "Rising #100",
       "featured": false,
       "category_cn": "AI 智能体",
-      "icon": "DS",
-      "desc_cn": "这是一个 AI 智能体 方向的 TypeScript 开源项目，主要用于：可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety researc…",
-      "stars": 2889,
-      "forks": 836,
+      "icon": "MU",
+      "desc_cn": "这是一个 AI 智能体 方向的 TypeScript 开源项目，主要用于：Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MC…",
+      "stars": 2705,
+      "forks": 152,
       "language": "TypeScript",
       "growth": {
         "rank": 100,
-        "stars_per_day": 63.75,
-        "created_at": "2026-11-01T04:50:41Z",
-        "pushed_at": "2026-12-15T20:56:24Z",
-        "synced_at": "2026-12-16T12:27:55.097451Z"
+        "stars_per_day": 62.09,
+        "created_at": "2026-11-03T17:45:18Z",
+        "pushed_at": "2026-12-17T07:10:32Z",
+        "synced_at": "2026-12-17T07:20:32.808357Z"
       }
     }
   ]
