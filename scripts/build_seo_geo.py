@@ -543,6 +543,14 @@ def write_sitemap() -> None:
     for path in collection_paths:
         if path != "/collections/":
             urls.append((path, "weekly", "0.82"))
+    projects = load_json(ROOT / "data" / "projects.json")
+    project_slugs: set[str] = set()
+    for project in projects:
+        slug = re.sub(r"[^a-z0-9]+", "-", project.get("name", "").lower()).strip("-")
+        if not slug or slug in project_slugs:
+            continue
+        project_slugs.add(slug)
+        urls.append((f"/projects/{slug}/", "weekly", "0.7"))
     body = ["<?xml version=\"1.0\" encoding=\"UTF-8\"?>", '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for path, freq, prio in urls:
         body.append(f"  <url><loc>{BASE}{path}</loc><changefreq>{freq}</changefreq><priority>{prio}</priority></url>")
@@ -552,6 +560,11 @@ def write_sitemap() -> None:
 
 def write_llms() -> None:
     now = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
+    projects = load_json(ROOT / "data" / "projects.json")
+    project_lines = "\n".join(
+        f"- [{p.get('name', '')}]({BASE}/projects/{re.sub(r'[^a-z0-9]+', '-', p.get('name', '').lower()).strip('-')}/): {(p.get('desc_cn') or p.get('desc') or '').strip()}"
+        for p in projects
+    )
     content = f"""# ShipinHao Open Source Nav
 
 Canonical site: {BASE}/
@@ -570,6 +583,9 @@ A navigation-style directory of useful GitHub and open-source projects, with a d
 - Free project submission: {BASE}/submit.html
 - Project data: {BASE}/data/projects.json
 - Rising project data: {BASE}/data/github-rising.json
+
+## Curated projects
+{project_lines}
 
 ## Categories
 AI Agents, Web Frameworks, Docs & Knowledge, No-Code & Admin, Backend & Database, Automation, Data & Analytics, Deployment, Ops & Monitoring, Content & CMS.

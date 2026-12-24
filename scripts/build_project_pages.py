@@ -187,6 +187,18 @@ def build_project_page(p: dict, projects: list[dict]) -> str:
 
     # Tags HTML
     tags_html = "".join(f'<span class="tag-chip">{esc(t)}</span>' for t in tags[:6])
+    speed_stat_html = (
+        f'<div class="stat-box"><strong>{spd:.1f}</strong><small>Stars/天</small></div>'
+        if spd > 0 else ""
+    )
+    english_desc_html = (
+        f'<p lang="en" class="english-desc">{esc(en)}</p>'
+        if en and en != cn else ""
+    )
+    tags_section_html = (
+        f'<div class="detail-section"><h2>项目标签</h2><div class="tags-wrap">{tags_html}</div></div>'
+        if tags else ""
+    )
 
     body = f"""
     <section class="search-section small trend-hero">
@@ -205,7 +217,7 @@ def build_project_page(p: dict, projects: list[dict]) -> str:
           <div class="detail-stats">
             <div class="stat-box"><strong>{stars:,}</strong><small>GitHub Stars</small></div>
             <div class="stat-box"><strong>{forks:,}</strong><small>Forks</small></div>
-            {"<div class=\"stat-box\"><strong>" + f"{spd:.1f}" + "</strong><small>Stars/天</small></div>" if spd > 0 else ""}
+            {speed_stat_html}
             <div class="stat-box"><strong>{esc(lang)}</strong><small>主要语言</small></div>
           </div>
           <a class="github-link" href="{esc(p.get('url'))}" target="_blank" rel="noopener noreferrer">在 GitHub 上查看 →</a>
@@ -214,7 +226,7 @@ def build_project_page(p: dict, projects: list[dict]) -> str:
         <div class="detail-section">
           <h2>项目简介</h2>
           <p lang="zh-CN">{esc(cn)}</p>
-          {"<p lang=\"en\" class=\"english-desc\">" + esc(en) + "</p>" if en and en != cn else ""}
+          {english_desc_html}
         </div>
 
         <div class="detail-section">
@@ -230,7 +242,7 @@ def build_project_page(p: dict, projects: list[dict]) -> str:
           </table>
         </div>
 
-        {"<div class=\"detail-section\"><h2>项目标签</h2><div class=\"tags-wrap\">" + tags_html + "</div></div>" if tags else ""}
+        {tags_section_html}
 
         <section class="faq-panel">
           <h2>常见问题</h2>
