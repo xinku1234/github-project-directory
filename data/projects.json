@@ -12521,5 +12521,24 @@
       "pushed_at": "2026-12-12T01:42:37Z",
       "synced_at": "2026-12-24T07:28:24.205967Z"
     }
+  },
+  {
+    "name": "xxx-holic/wishtoapp-ai-starter-kit",
+    "category": "AI Agents",
+    "url": "https://github.com/xxx-holic/wishtoapp-ai-starter-kit",
+    "desc": "A WishToApp API gateway starter kit with one-session Claude Code and Codex launchers, client examples, and an offline token-cost estimator.",
+    "tags": [
+      "ai-coding",
+      "api-gateway",
+      "claude-code",
+      "codex-cli",
+      "developer-tools"
+    ],
+    "category_cn": "AI 智能体",
+    "icon": "WA",
+    "desc_cn": "WishToApp API 网关接入工具包，提供 Claude Code、Codex CLI 等客户端的单次会话启动脚本、API 示例和离线调用费用估算；默认连接 WishToApp，网关及价目来源由服务方提供。",
+    "stars": 0,
+    "forks": 0,
+    "language": "Python"
   }
 ]
