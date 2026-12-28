@@ -2,15 +2,15 @@
 
 **Live site: [https://daohang.bot.cd](https://daohang.bot.cd)**
 
-A curated directory of 300+ trending GitHub open-source projects with daily updates, Chinese/English descriptions, and AI-readable structured data.
+A curated directory of 480+ trending GitHub open-source projects with daily updates, Chinese/English descriptions, and AI-readable structured data.
 
 ## What's Inside
 
-- **300+ project detail pages** with stars, forks, language, growth metrics
+- **480+ project detail pages** with stars, forks, language, growth metrics
 - **6 topical hubs**: AI Agents, AI Coding Tools, MCP Ecosystem, Web Development, DevOps, Automation
-- **35 guide articles**: comparisons, best-of lists, how-to guides
+- **43 guide articles**: comparisons, best-of lists, how-to guides
 - **50 tag pages** for technology-specific browsing
-- **Daily rising projects** synced from GitHub Search API
+- - **Daily rising projects** synced from GitHub Search API
 - **RSS + JSON feeds** for readers and aggregators
 - **Full SEO/GEO**: JSON-LD structured data, sitemap, llms.txt, IndexNow
 
