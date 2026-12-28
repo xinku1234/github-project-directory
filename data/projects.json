@@ -1,5 +1,45 @@
 [
   {
+    "name": "BigTiger12688/BatteryHub",
+    "category": "MCP & Tools",
+    "url": "https://github.com/BigTiger12688/BatteryHub",
+    "desc": "Rust Windows x64 Bluetooth & 2.4 GHz peripheral battery monitor with --demo --json CLI and optional local MCP tool (GPL-3.0-or-later).",
+    "tags": [
+      "rust",
+      "windows",
+      "bluetooth",
+      "battery-monitor",
+      "mcp"
+    ],
+    "badge": "MCP Tool",
+    "featured": false,
+    "category_cn": "MCP 工具",
+    "icon": "BH",
+    "desc_cn": "基于 Rust 的 Windows x64 蓝牙与 2.4 GHz 外设电量监控工具，支持 --demo --json CLI 和可选本地 MCP 工具（GPL-3.0-or-later 许可）。",
+    "language": "Rust"
+  },
+  {
+    "name": "mikrotik-mcp/mikrotik-mcp",
+    "category": "Ops & Monitoring",
+    "url": "https://github.com/mikrotik-mcp/mikrotik-mcp",
+    "desc": "MIT-licensed Bun/SSH MCP server for RouterOS management, config diff, and offline firewall testing.",
+    "tags": [
+      "mikrotik",
+      "routeros",
+      "ssh",
+      "mcp",
+      "bun"
+    ],
+    "badge": "MCP Tool",
+    "featured": false,
+    "category_cn": "运维监控",
+    "icon": "MM",
+    "desc_cn": "基于 MIT 许可的 Bun/SSH MCP 服务器，用于 RouterOS 管理、配置差异对比与离线防火墙测试。",
+    "stars": 52,
+    "forks": 12,
+    "language": "TypeScript"
+  },
+  {
     "name": "microsoft/agent-framework",
     "category": "AI Agents",
     "url": "https://github.com/microsoft/agent-framework",
