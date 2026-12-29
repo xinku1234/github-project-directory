@@ -24,17 +24,17 @@
     "url": "https://github.com/mikrotik-mcp/mikrotik-mcp",
     "desc": "MIT-licensed Bun/SSH MCP server for RouterOS management, config diff, and offline firewall testing.",
     "tags": [
-      "mikrotik",
-      "routeros",
+      "MikroTik",
+      "RouterOS",
       "ssh",
-      "mcp",
+      "MCP",
       "bun"
     ],
     "badge": "MCP Tool",
     "featured": false,
     "category_cn": "运维监控",
     "icon": "MM",
-    "desc_cn": "基于 MIT 许可的 Bun/SSH MCP 服务器，用于 RouterOS 管理、配置差异对比与离线防火墙测试。",
+    "desc_cn": "MikroTik MCP 是一款采用 MIT 许可证的开源网络运维工具。网络管理员可以通过 MCP 客户端查询 RouterOS 设备状态、对比配置快照，还能用导出的配置离线测试防火墙规则。例如，修改规则后，原有的 SSH 会话仍然可用，新连接却失败了。管理员可以分别模拟这两种连接，查看各自命中了哪条规则，无需改动线上路由器。Memory 现已支持保留网络依赖关系的变更历史，记录网关切换时间后，管理员可以在时间线上查到故障发生时服务器使用的是哪个网关，再与实际路由核对。",
     "stars": 52,
     "forks": 12,
     "language": "TypeScript"
