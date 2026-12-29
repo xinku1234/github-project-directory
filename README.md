@@ -10,7 +10,7 @@ A curated directory of 480+ trending GitHub open-source projects with daily upda
 - **6 topical hubs**: AI Agents, AI Coding Tools, MCP Ecosystem, Web Development, DevOps, Automation
 - **43 guide articles**: comparisons, best-of lists, how-to guides
 - **50 tag pages** for technology-specific browsing
-- - **Daily rising projects** synced from GitHub Search API
+- **Daily rising projects** synced from GitHub Search API
 - **RSS + JSON feeds** for readers and aggregators
 - **Full SEO/GEO**: JSON-LD structured data, sitemap, llms.txt, IndexNow
 
