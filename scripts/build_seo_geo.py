@@ -524,6 +524,8 @@ def write_sitemap() -> None:
         ("/", "daily", "1.0"),
         ("/categories/", "weekly", "0.9"),
         ("/collections/", "weekly", "0.9"),
+        ("/hubs/", "weekly", "0.9"),
+        ("/tags/", "weekly", "0.9"),
         ("/trending/", "daily", "0.95"),
         ("/daily-brief/", "daily", "0.94"),
         ("/projects/", "daily", "0.9"),
@@ -552,8 +554,14 @@ def write_sitemap() -> None:
         project_slugs.add(slug)
         urls.append((f"/projects/{slug}/", "weekly", "0.7"))
     body = ["<?xml version=\"1.0\" encoding=\"UTF-8\"?>", '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    lastmod = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    seen_locs: set[str] = set()
     for path, freq, prio in urls:
-        body.append(f"  <url><loc>{BASE}{path}</loc><changefreq>{freq}</changefreq><priority>{prio}</priority></url>")
+        loc = f"{BASE}{path}"
+        if loc in seen_locs:
+            continue
+        seen_locs.add(loc)
+        body.append(f"  <url><loc>{loc}</loc><lastmod>{lastmod}</lastmod><changefreq>{freq}</changefreq><priority>{prio}</priority></url>")
     body.append("</urlset>")
     (ROOT / "sitemap.xml").write_text("\n".join(body) + "\n", encoding="utf-8")
 
@@ -578,11 +586,15 @@ A navigation-style directory of useful GitHub and open-source projects, with a d
 - All tools: {BASE}/projects/
 - Categories: {BASE}/categories/
 - Collections: {BASE}/collections/
+- Hubs: {BASE}/hubs/
+- Tags: {BASE}/tags/
 - Guides: {BASE}/guides/
 - Free AI coding agents guide: {BASE}/guides/free-ai-coding-agents-freebuff-codebuff.html
 - Free project submission: {BASE}/submit.html
 - Project data: {BASE}/data/projects.json
 - Rising project data: {BASE}/data/github-rising.json
+- Sitemap: {BASE}/sitemap.xml
+- Curated projects count: {len(projects)}
 
 ## Curated projects
 {project_lines}
@@ -634,9 +646,12 @@ Important URLs:
 - Projects: {BASE}/projects/
 - Categories: {BASE}/categories/
 - Collections: {BASE}/collections/
+- Hubs: {BASE}/hubs/
+- Tags: {BASE}/tags/
 - Guides: {BASE}/guides/
 - Project data: {BASE}/data/projects.json
 - Rising data: {BASE}/data/github-rising.json
+- Curated projects count: {len(projects)}
 - AI/search reference: {BASE}/llms.txt
 - Sitemap: {BASE}/sitemap.xml
 
