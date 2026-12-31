@@ -27,6 +27,7 @@ jobs:
           python3 -m pip install --upgrade pillow
           python3 scripts/sync_github_rising.py
           python3 scripts/sync_project_stats.py
+          python3 scripts/build_project_pages.py
           python3 scripts/build_seo_geo.py
           python3 scripts/generate_daily_brief_snapshot.py
       - name: Commit updated project data, pages, and share snapshot
