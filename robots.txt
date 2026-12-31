@@ -8,9 +8,13 @@ Allow: /data/github-rising.json
 Allow: /trending/
 Allow: /categories/
 Allow: /collections/
-
+Allow: /feed.xml
+Allow: /feed.json
 
 User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
 Allow: /
 
 User-agent: ClaudeBot
@@ -25,12 +29,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Allow: /feed.xml
-Allow: /feed.json
-
 Sitemap: https://daohang.bot.cd/sitemap.xml
-LLMs: https://daohang.bot.cd/llms.txt
-AI: https://daohang.bot.cd/ai.txt
-
-# IndexNow
-IndexNow: 79690740ed70add590caa98f222d4635
