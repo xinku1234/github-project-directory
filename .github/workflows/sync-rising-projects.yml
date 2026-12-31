@@ -34,7 +34,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if ! git diff --quiet; then
-            git add data/projects.json data/github-rising.json trending/index.html daily-brief/index.html categories collections submit.html sitemap.xml llms.txt robots.txt assets/daily-brief-share.png scripts/generate_daily_brief_snapshot.py
+            git add data/projects.json data/github-rising.json trending/index.html daily-brief/index.html categories collections submit.html sitemap.xml llms.txt robots.txt assets/daily-brief-share.png scripts/generate_daily_brief_snapshot.py index.html ai.txt feed.xml feed.json guides/ hubs/ projects/ tags/
             git commit -m "Sync GitHub daily brief and share snapshot"
             git push
           else
